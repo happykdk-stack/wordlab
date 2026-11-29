@@ -35,9 +35,10 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
-  "lastUpdatedKST": "2026-11-28",
+  "lastUpdatedKST": "2026-11-29",
   "history": [
     {
       "date": "2026-10-25",
@@ -1899,6 +1900,59 @@
           "Educational growth",
           "Environmental system",
           "Social framework"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "adult": [
+        "Operational efficiency",
+        "Corrective action",
+        "Actionable insight",
+        "Knowledge transfer",
+        "Capacity utilization",
+        "Exception handling",
+        "Effective root cause analysis",
+        "Evidence-based performance analysis",
+        "Structured contingency planning",
+        "Evidence-based risk assessment"
+      ],
+      "kids": {
+        "1-2": [
+          "Blue chair",
+          "Bright shirt",
+          "Blue shirt",
+          "Soft ribbon",
+          "Green ribbon",
+          "Lovely umbrella",
+          "Bright ribbon",
+          "Small window",
+          "Pretty umbrella",
+          "Pretty teddy bear"
+        ],
+        "3-4": [
+          "Natural water supply",
+          "Earth species",
+          "Underground soil layer",
+          "Solar discovery",
+          "Volcanic fossil record",
+          "Global species",
+          "Desert fossil record",
+          "Weather habitat",
+          "Global landscape",
+          "Seasonal rock formation"
+        ],
+        "5-6": [
+          "Social development",
+          "Democratic growth",
+          "Social policy",
+          "Educational impact",
+          "Sustainable research",
+          "Educational influence",
+          "Social challenges",
+          "Global resources",
+          "Democratic impact",
+          "Global challenges"
         ]
       }
     }
