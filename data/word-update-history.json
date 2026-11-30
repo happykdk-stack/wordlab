@@ -36,9 +36,10 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
-  "lastUpdatedKST": "2026-11-29",
+  "lastUpdatedKST": "2026-11-30",
   "history": [
     {
       "date": "2026-10-25",
@@ -1953,6 +1954,59 @@
           "Global resources",
           "Democratic impact",
           "Global challenges"
+        ]
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "adult": [
+        "Evidence-based stakeholder communication",
+        "Continuous capacity planning",
+        "Collaborative service recovery",
+        "Continuous stakeholder communication",
+        "Comprehensive service evaluation",
+        "Operational case management",
+        "Effective workflow optimization",
+        "Comprehensive case management",
+        "Customer-focused root cause analysis",
+        "Preventive team coordination"
+      ],
+      "kids": {
+        "1-2": [
+          "New teddy bear",
+          "Beautiful pencil",
+          "Small ball",
+          "Small bird",
+          "Small boat",
+          "Small book",
+          "Small desk",
+          "Small door",
+          "Small kite",
+          "Small sock"
+        ],
+        "3-4": [
+          "Tropical animal migration",
+          "Freshwater water supply",
+          "Wild water cycle",
+          "Freshwater rock formation",
+          "Polar fossil record",
+          "Volcanic rock formation",
+          "Tropical plant life",
+          "Mountain discovery",
+          "River energy source",
+          "Ancient research"
+        ],
+        "5-6": [
+          "Human perspective",
+          "Human policy",
+          "Historical cooperation",
+          "Technological challenges",
+          "Scientific influence",
+          "Democratic perspective",
+          "Historical resources",
+          "International influence",
+          "Sustainable progress",
+          "Social system"
         ]
       }
     }
