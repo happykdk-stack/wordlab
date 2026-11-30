@@ -37,7 +37,10 @@ function verifyRow(row, group, seen, lexicon) {
     throw Error(group + ': invalid vocabulary fields');
   }
   const [word, korean, note, example, translation] = row;
-  if (!headword.test(word) || word.length > 32 || (lexicon && !lexicon.has(key(word)))) {
+  if (!headword.test(word)) {
+    throw Error(group + ': vocabulary cards require a single word; idioms and phrases are excluded (' + word + ')');
+  }
+  if (word.length > 32 || (lexicon && !lexicon.has(key(word)))) {
     throw Error(group + ': unrecognized single headword ' + word);
   }
   const id = key(word);
@@ -81,7 +84,7 @@ async function generate(usedWords, titles, date) {
     'Write a bilingual learning lesson. Return JSON with adult, kids and story keys.',
     'adult: exactly 10 rows, each [English headword, Korean workplace meaning, accurate Korean etymology or transparent word-formation note, natural English example, faithful Korean example translation]. Use practical intermediate or advanced American workplace terms.',
     'kids: an object with exactly 10 rows each for "1-2", "3-4", "5-6". Each row is [English headword, Korean meaning, one suitable emoji, natural English example]. Grades 1-2 use simple everyday words, 3-4 use intermediate school and nature words, 5-6 use more advanced school words.',
-    'All 40 headwords must be different, standard English dictionary headwords, letters A-Z only. No phrases, hyphens, inflections used as a headword, artificial combinations or proper nouns. Every example must contain the exact headword as a standalone word, case insensitive.',
+    'Use 40 distinct standard English dictionary headwords, each one word using only letters A-Z. Exclude idioms, phrasal verbs, fixed expressions, multiword terms, hyphenated forms, inflections used as headwords, artificial combinations and proper nouns. Every example must contain its exact headword as a standalone word, case insensitive.',
     'story: {title, topic, words, paragraphs, translation}. Write a unique natural English workplace story of 90-170 words in exactly two paragraphs (each at least 130 characters) and a faithful Korean translation in two paragraphs separated by a blank line.',
     'The story words array must list 5 distinct adult headwords from this batch. In the English story place double braces around each selected word exactly once, matching its spelling and capitalization (use lowercase headwords if needed for natural sentences). Do not use braces in Korean.',
     'Choose the topic from: ' + themes.join(', '),
