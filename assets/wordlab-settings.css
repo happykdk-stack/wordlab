@@ -156,6 +156,11 @@ html[data-wl-placement]:not([data-wl-placement="default"]) .panel .kids-card-she
 }
 
 @media (max-width: 600px) {
+  body:has(:is(#tab-card, #tab-review).active) .study-card-shell .card.study-polished {
+    height: clamp(264px, calc(100dvh - 326px), 346px) !important;
+    min-height: 264px !important;
+    max-height: 346px !important;
+  }
   .panel .kids-card-shell .flash:not(.quiz-prompt) {
     height: clamp(166px, 25dvh, 220px) !important;
     max-height: 220px !important;
@@ -166,6 +171,14 @@ html[data-wl-placement]:not([data-wl-placement="default"]) .panel .kids-card-she
   .panel .kids-card-shell .flash:not(.quiz-prompt) {
     height: clamp(146px, 23dvh, 190px) !important;
     max-height: 190px !important;
+  }
+}
+
+@media (max-width: 600px) and (max-height: 690px) {
+  body:has(:is(#tab-card, #tab-review).active) .study-card-shell .card.study-polished {
+    height: 254px !important;
+    min-height: 254px !important;
+    max-height: 254px !important;
   }
 }
 
