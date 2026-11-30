@@ -993,7 +993,7 @@ function maskedEmail(email){const p=String(email||'').split('@');if(p.length!==2
 function safeRankLabel(entry){const label=String(entry.nickname||'');const at=label.indexOf('@');return at>0&&label.includes('***')&&label.slice(at+1).includes('.')?' '+label.trim():'기존 사용자 (재로그인 필요)'}
 
 function vocabHistoryHTML(){
- return '<section class="vocab-history" data-wordlab-history="adult"><h3>📅 단어 업데이트 이력</h3><p class="small">최근 단어 업데이트: <b data-history-latest>확인 중…</b> · 현재 <b>'+DATA.length+'개</b></p><div data-history-list class="vocab-history-list">업데이트 기록을 확인하고 있습니다.</div></section>';
+ return '<section class="vocab-history" data-wordlab-history="adult"><h3>📅 단어 업데이트 이력</h3><p class="small">최근 단어 업데이트: <b data-history-latest>확인 중…</b> · 현재 <b>'+visibleWords().length+'개</b></p><div data-history-list class="vocab-history-list">업데이트 기록을 확인하고 있습니다.</div></section>';
 }
 
 async function refreshWordlabHistory(){
@@ -1309,9 +1309,10 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&currentUs
 };
 let progress={};try{progress=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 let mode='review',index=0,flipped=false,deck=[],answered=false,score=0,done=0;let reviewAutoPlay=false,reviewVoiceToken=0,reviewAutoTimer=null;
-const app=document.getElementById('app');document.getElementById('total').textContent=DATA.length+'개 단어';
+const app=document.getElementById('app');
+function isSingleHeadword(word){return /^[A-Za-z]+$/.test(word)}
 function reviewWordCount(){
- return DATA.reduce((count,word)=>count+(progress[word[0].toLowerCase()]==='missed'?1:0),0);
+ return visibleWords().filter(word=>progress[word[0].toLowerCase()]==='missed').length;
 }
 function updateReviewWordCount(){
  for(const [id,status] of [['unclassifiedCount','unclassified'],['knownCardCount','known']]){const el=document.getElementById(id);if(el)el.textContent=String(visibleWords().filter(x=>status==='known'?progress[x[0].toLowerCase()]==='known':!['known','missed'].includes(progress[x[0].toLowerCase()])).length)}
@@ -1333,6 +1334,7 @@ function kstDate(offset=0){
 function initializeSrs(){
  let changed=false;
  for(const word of DATA){
+  if(!isSingleHeadword(word[0]))continue;
   const key=word[0].toLowerCase();
   if(!srs[key]&&(progress[key]==='known'||progress[key]==='missed')){
    srs[key]={level:0,due:kstDate(),reviews:0};changed=true;
@@ -1346,7 +1348,7 @@ function saveSrs(){
 }
 function dueWordList(){
  const today=kstDate();
- return DATA.filter(word=>{
+ return visibleWords().filter(word=>{
   const state=srs[word[0].toLowerCase()];
   return state&&typeof state.due==='string'&&state.due<=today;
  });
@@ -1363,7 +1365,7 @@ function scheduleSrs(word,correct){
  srs[key]={level,reviews:(prev.reviews||0)+1,due:kstDate(intervals[level]),last:kstDate()};
  saveSrs();
 }
-initializeSrs();
+
 function save(){try{localStorage.setItem(KEY,JSON.stringify(progress))}catch(e){}updateReviewWordCount()}
 function shuffle(a){const result=[...a];for(let i=result.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[result[i],result[j]]=[result[j],result[i]]}return result}
 function copyWordForGoogleAI(encoded){
@@ -1377,7 +1379,8 @@ function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;',
 const CUSTOM_WORDS_KEY='wordlab_custom_words_v1';
 const HIDDEN_WORDS_KEY='wordlab_hidden_words_v1';
 let hiddenWords=new Set();try{const saved=JSON.parse(localStorage.getItem(HIDDEN_WORDS_KEY)||'[]');if(Array.isArray(saved))hiddenWords=new Set(saved.map(x=>String(x).toLowerCase()))}catch(e){}
-function visibleWords(){return DATA.filter(w=>!hiddenWords.has(w[0].toLowerCase()))}
+function visibleWords(){return DATA.filter(w=>isSingleHeadword(w[0])&&!hiddenWords.has(w[0].toLowerCase()))}
+initializeSrs();
 
 function loadCustomWords(){
  let saved=[];try{saved=JSON.parse(localStorage.getItem(CUSTOM_WORDS_KEY)||'[]')}catch(e){}
@@ -1391,6 +1394,7 @@ function loadCustomWords(){
  }
 }
 loadCustomWords();
+document.getElementById('total').textContent=visibleWords().length+'개 단어';
 const BUILTIN_WORDS=new Set(DATA.map(w=>w[0].toLowerCase()).filter(w=>{
  let saved=[];try{saved=JSON.parse(localStorage.getItem(CUSTOM_WORDS_KEY)||'[]')}catch(e){}
  return !Array.isArray(saved)||!saved.some(row=>Array.isArray(row)&&String(row[0]).toLowerCase()===w);
@@ -1501,7 +1505,7 @@ function toggleWordManagerMeanings(){
 }
 function renderWordManager(){
  const active=visibleWords();
- const hidden=DATA.filter(w=>hiddenWords.has(w[0].toLowerCase()));
+ const hidden=DATA.filter(w=>isSingleHeadword(w[0])&&hiddenWords.has(w[0].toLowerCase()));
  return '<div class="word-manager"><h3>단어 관리 ('+active.length+'개)</h3>'+
  '<label for="wordManagerFilter">단어 검색</label><input id="wordManagerFilter" type="search" placeholder="단어 또는 뜻으로 검색" oninput="filterWordManager()" style="width:100%;padding:10px;margin:8px 0;border:1px solid #cbd5e1;border-radius:10px">'+
  '<div class="word-manager-toolbar"><span>영어 단어 / 한국어 뜻</span><button id="wordManagerMeaningToggle" type="button" class="secondary" aria-pressed="'+(!wordManagerMeaningsVisible)+'" onclick="toggleWordManagerMeanings()">'+(wordManagerMeaningsVisible?'뜻 가리기':'뜻 보기')+'</button></div>'+
@@ -1557,7 +1561,7 @@ function saveCustomWord(event){
  const word=document.getElementById('customWordInput').value.trim();
  const meaning=document.getElementById('customMeaningInput').value.trim();
  const status=document.getElementById('customWordStatus');
- if(!/^[A-Za-z][A-Za-z '-]*$/.test(word)){status.textContent='영어 단어 또는 영어 표현을 입력해 주세요.';return}
+ if(!isSingleHeadword(word)){status.textContent='영어 단어 한 개를 입력해 주세요.';return}
  if(!meaning){status.textContent='한국어 뜻을 입력해 주세요.';return}
  if(DATA.some(w=>w[0].trim().toLowerCase()===word.toLowerCase())){status.textContent='이미 전체카드에 있는 단어입니다.';return}
  let saved=[];try{saved=JSON.parse(localStorage.getItem(CUSTOM_WORDS_KEY)||'[]')}catch(e){}
@@ -2197,7 +2201,7 @@ function playRecordedWord(word){
  prepareWordAudio(word);
 }
 function speak(){if(!deck[index])return;reviewAutoPlay=false;stopReviewVoice();releaseStudyWakeLock();cancelWordAudio();playRecordedWord(deck[index][0])}
-function options(x){const distractors=shuffle(DATA.filter(y=>y[0]!==x[0])).slice(0,3);return shuffle([x,...distractors])}
+function options(x){const distractors=shuffle(visibleWords().filter(y=>y[0]!==x[0])).slice(0,3);return shuffle([x,...distractors])}
 
 
 
@@ -2207,7 +2211,7 @@ function contextPattern(word){return new RegExp('\\b'+word+'\\b','i')}
 function contextAvailable(x){return !!x[3]&&contextPattern(x[0]).test(x[3])}
 function initContext(){
  const x=deck[done];
- contextChoices=shuffle([x,...shuffle(DATA.filter(y=>y[0]!==x[0])).slice(0,3)]);
+ contextChoices=shuffle([x,...shuffle(visibleWords().filter(y=>y[0]!==x[0])).slice(0,3)]);
  contextSelected=null;contextAnswered=false;
 }
 function contextBest(){try{return Number(localStorage.getItem(CONTEXT_BEST_KEY)||0)||0}catch(e){return 0}}
