@@ -138,3 +138,37 @@ html[data-wl-placement]:not([data-wl-placement="default"]) .study-card-shell .ca
 html[data-wl-placement]:not([data-wl-placement="default"]) .panel .kids-card-shell .flash:not(.quiz-prompt) {
   justify-content: safe var(--wl-place) !important;
 }
+
+.study-card-shell .card.study-polished,
+.study-card-shell .card.study-polished:has(.study-back) {
+  aspect-ratio: 1.6 / 1 !important;
+}
+
+@media (min-width: 768px) {
+  .study-card-shell { width: min(100%, 580px) !important; }
+}
+
+@media (min-width: 601px) {
+  .kids-card-shell .flash:not(.quiz-prompt) { aspect-ratio: 1 / 1.08; }
+}
+
+@media (max-width: 600px) {
+  .panel .kids-card-shell .flash:not(.quiz-prompt) {
+    height: clamp(166px, 25dvh, 220px) !important;
+    max-height: 220px !important;
+  }
+}
+
+@media (max-width: 600px) and (max-height: 730px) {
+  .panel .kids-card-shell .flash:not(.quiz-prompt) {
+    height: clamp(146px, 23dvh, 190px) !important;
+    max-height: 190px !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .study-card-shell .card.study-polished,
+  .study-card-shell .card.study-polished:has(.study-back) {
+    aspect-ratio: 1.38 / 1 !important;
+  }
+}
