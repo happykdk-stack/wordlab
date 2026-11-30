@@ -1,59 +1,73 @@
-name: Add daily WordLab words
+name: Publish daily WordLab lesson
 on:
   schedule:
-    - cron: "0 23 * * *" # primary: 08:00 KST
-    - cron: "17,43 23 * * *" # retries: 08:17 and 08:43 KST
-    - cron: "17 0,1 * * *" # fallback checks: 09:17 and 10:17 KST
+    - cron: "0 23 * * *" # 08:00 KST
+    - cron: "17,43 23 * * *" # 08:17 and 08:43 KST retries
+    - cron: "17 0,1 * * *" # 09:17 and 10:17 KST retries
   workflow_dispatch:
+  workflow_call:
   push:
+    branches: [main]
     paths:
       - ".github/workflows/daily-words.yml"
       - "scripts/add-daily-words.cjs"
-      - "data/word-bank.json"
+      - "scripts/generate-daily-stories.cjs"
+      - "scripts/verify-wordlab.cjs"
+      - "data/daily-lessons.json"
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: wordlab-daily-vocabulary
   cancel-in-progress: false
 jobs:
-  update-words:
+  publish-lesson:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 23
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: true
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Generate new words and verify counts
+      - name: Install the English headword dictionary
         run: |
-          node --check scripts/add-daily-words.cjs
-          node scripts/add-daily-words.cjs
-      - name: Verify app JavaScript
-        run: |
-          node - <<'NODE'
-          const fs = require('fs'), vm = require('vm');
-          for (const file of ['index.html','kids/index.html']) {
-            const html = fs.readFileSync(file,'utf8');
-            const blocks = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
-            for (const block of blocks) {
-              if (!block[1].trim()) continue;
-              if (/type=["']module["']/.test(block[0].slice(0,block[0].indexOf('>')))) continue;
-              new vm.Script(block[1], {filename:file});
-            }
-            console.log(file+': scripts valid');
-          }
-          NODE
-      - name: Commit updated word data and history
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends wordnet-base
+      - name: Generate and validate the daily vocabulary and story
+        id: lesson
+        continue-on-error: true
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/add-daily-words.cjs
+      - name: Validate JavaScript and cross-check published data
+        run: node --experimental-vm-modules scripts/verify-wordlab.cjs
+      - name: Commit complete lessons
         run: |
           git config user.name "wordlab-daily-bot"
           git config user.email "wordlab-daily-bot@users.noreply.github.com"
-          git add index.html kids/index.html data/word-update-history.json
+          git add index.html kids/index.html data/word-update-history.json assets/wordlab-stories.js
           if ! git diff --cached --quiet; then
-            git commit -m "vocab: add daily adult and grade-specific Kids words"
+            git commit -m "lessons: publish validated words and story"
             git pull --rebase origin main
+            node --experimental-vm-modules scripts/verify-wordlab.cjs
             git push origin HEAD:main
-          else
-            echo "Already updated for today; no changes to publish."
           fi
+      - name: Request Pages build if the lesson commit is unpublished
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head_sha=$(git rev-parse HEAD)
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq "{commit, status}" 2>/dev/null || true)
+          latest_sha=$(jq -r ".commit // empty" <<< "$latest")
+          latest_status=$(jq -r ".status // empty" <<< "$latest")
+          if [[ "$head_sha" != "$latest_sha" || "$latest_status" == "errored" ]]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq .status
+          fi
+      - name: Report incomplete dates
+        if: always() && steps.lesson.outcome == 'failure'
+        run: |
+          echo "::error::A complete daily lesson was unavailable. Check the generator log and OPENAI_API_KEY configuration."
+          exit 1

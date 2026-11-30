@@ -1,0 +1,105 @@
+.wl-settings {
+  --wl-surface: #fff;
+  --wl-ink: #222139;
+  --wl-muted: #625e77;
+  --wl-border: #ded9ec;
+  --wl-soft: #f5f2fc;
+  width: min(100% - 24px, 520px);
+  max-height: calc(100dvh - 28px);
+  overflow: auto;
+  box-sizing: border-box;
+  border: 1px solid var(--wl-border);
+  border-radius: 18px;
+  padding: clamp(14px, 4vw, 24px);
+  background: var(--wl-surface);
+  color: var(--wl-ink);
+  text-align: left;
+  box-shadow: 0 15px 50px #180f483a;
+}
+.wl-settings::backdrop { background: #19132b96; }
+.wl-settings-header, .wl-settings-footer, .wl-select {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.wl-settings-header h2 { margin: 0; color: inherit; }
+.wl-settings-scope, .wl-settings-footer [role="status"] { color: var(--wl-muted); font-size: .85rem; }
+.wl-settings-controls { display: grid; gap: 10px; }
+.wl-range { display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; }
+.wl-range input { grid-column: 1 / -1; width: 100%; margin: 0; padding: 0; }
+.wl-range output { font-variant-numeric: tabular-nums; }
+.wl-select select { width: auto; min-width: 112px; font: inherit; color: inherit; background: var(--wl-surface); }
+.wl-check { display: flex; align-items: center; gap: 8px; }
+.wl-check input { width: auto; margin: 0; }
+.wl-preview {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+  overflow-wrap: anywhere;
+  background: var(--wl-soft);
+  border: 1px solid var(--wl-border);
+  border-radius: 12px;
+  margin: 16px 0;
+  padding: 12px;
+}
+.wl-preview-word { font-size: var(--wl-preview-word, 36px); font-weight: 800; line-height: 1.08; }
+.wl-preview-meaning { font-size: var(--wl-preview-meaning, 30px); line-height: 1.15; }
+.wl-preview-example { font-size: var(--wl-preview-example, 16px); line-height: 1.25; }
+.wl-reveal { display: none; }
+[data-wl-hide-meaning] .wl-meaning-slot:not(.is-revealed) .wl-ko-content { display: none; }
+[data-wl-hide-meaning] .wl-meaning-slot:not(.is-revealed) .wl-reveal { display: inline-block; }
+[data-wl-hide-meaning] .study-back .wl-meaning-slot:not(.is-revealed) ~ :is(.study-etymology,.study-examples) :is(.etymology-note,.etymology-origin,.ko) { visibility: hidden; }
+
+html[data-wl-size-word] .study-card-shell .card.study-polished .study-main-word {
+  font-size: var(--wl-word) !important;
+}
+html[data-wl-size-meaning] .study-card-shell .card.study-polished:has(.study-back) .study-main-meaning {
+  font-size: var(--wl-meaning) !important;
+}
+html[data-wl-size-example] .study-card-shell .card.study-polished .study-single-example .example {
+  font-size: var(--wl-example) !important;
+}
+html[data-wl-size-example] .study-card-shell .card.study-polished .study-single-example .ko {
+  font-size: var(--wl-example) !important;
+}
+html[data-wl-size-word] .kids-card-shell .flash .word,
+html[data-wl-size-word] .quiz-prompt .word { font-size: var(--wl-word) !important; overflow-wrap: anywhere; }
+html[data-wl-size-meaning] .kids-card-shell .flash .meaning { font-size: var(--wl-meaning) !important; overflow-wrap: anywhere; }
+html[data-wl-size-example] .kids-card-shell .flash .sentence { font-size: var(--wl-example) !important; overflow-wrap: anywhere; }
+html[data-wl-size-word] .study-card-shell .card.study-polished .study-main-word,
+html[data-wl-size-meaning] .study-card-shell .card.study-polished:has(.study-back) .study-main-meaning {
+  max-height: 29% !important;
+}
+html[data-wl-size-example] .study-card-shell .card.study-polished .study-single-example .example-pair { flex-wrap: wrap; }
+html[data-wl-size-example] .study-card-shell .card.study-polished .study-single-example .example-text { flex-basis: 70% !important; overflow-wrap: anywhere; }
+
+html[data-wl-theme="dark"] { color-scheme: dark; background: #191625; }
+html[data-wl-theme="dark"] body { background: #191625 !important; color: #f3edf9 !important; }
+[data-wl-theme="dark"] .wl-settings {
+  --wl-surface: #242034;
+  --wl-ink: #f3edf9;
+  --wl-muted: #d8cde9;
+  --wl-border: #514764;
+  --wl-soft: #322944;
+}
+[data-wl-theme="dark"] :is(.panel,.flash,.study-card-shell .card.study-polished,.study-etymology,.study-single-example,.example-pair,.stat,.notice,.rankrow,.rank-comment,.quiz-correction,.profile-dropdown,.profile-option,.vocab-history,.vocab-history-item,.story-tile,.story-library,.story-reading,.story-paragraph,.quiz-scoreboard,.meaning-popup) {
+  background: #282338 !important;
+  color: #f3edf9 !important;
+  border-color: #514764 !important;
+}
+[data-wl-theme="dark"] :is(h1,h2,h3,.sub,.small,footer,.footer,.hint,.word,.meaning,.sentence,.ko,.example,.study-main-word,.study-main-meaning,.study-pronunciation,.study-pron-korean,.study-face-label,.etymology-heading,.etymology-note,.etymology-origin,.meta,.story-tile-title,.vocab-history-item span) {
+  color: #f3edf9 !important;
+}
+[data-wl-theme="dark"] :is(.secondary,.tabs button:not(.active),.grades button:not(.active),.choice,.wl-reveal) {
+  background: #39304f !important;
+  color: #fff !important;
+  border-color: #66587e !important;
+}
+[data-wl-theme="dark"] :is(a,.word-ai-search a) { color: #ddc7ff; }
+
+.vocab-history-item:is(details) { display: block; }
+.vocab-history-item summary { cursor: pointer; }
+.vocab-history-item p { margin: 6px 0 0; overflow-wrap: anywhere; }
+.vocab-history-list { max-height: 26rem; overflow-y: auto; }

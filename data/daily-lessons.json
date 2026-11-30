@@ -1,0 +1,558 @@
+{
+  "2026-11-30": {
+    "adult": [
+      [
+        "Amortize",
+        "비용을 여러 기간에 나누어 상각하다",
+        "프랑스어 amortir는 ‘소멸시키다’라는 뜻에서 왔습니다. 회계에서는 비용이나 부채를 기간에 걸쳐 줄인다는 뜻입니다.",
+        "We will amortize the software cost over three years.",
+        "우리는 소프트웨어 비용을 3년에 걸쳐 상각할 것입니다."
+      ],
+      [
+        "Decentralize",
+        "권한을 분산하다",
+        "de-는 ‘떼어 내다’, centralize는 ‘중앙에 집중시키다’입니다.",
+        "We plan to decentralize purchasing decisions this year.",
+        "우리는 올해 구매 결정 권한을 분산할 계획입니다."
+      ],
+      [
+        "Diversify",
+        "다각화하다",
+        "diverse는 ‘다양한’, -ify는 ‘~하게 만들다’입니다.",
+        "We need to diversify our supplier base before expanding.",
+        "사업을 확장하기 전에 공급업체를 다각화해야 합니다."
+      ],
+      [
+        "Underwrite",
+        "사업의 재정적 위험을 보증하다",
+        "under와 write의 결합으로, 과거 보험 계약서 아래에 이름을 쓰고 위험을 인수한 관행에서 유래했습니다.",
+        "The insurer agreed to underwrite the new policy.",
+        "보험사가 새 보험 계약의 위험을 인수하기로 했습니다."
+      ],
+      [
+        "Procure",
+        "필요한 물품을 조달하다",
+        "라틴어 procurare는 ‘돌보다, 처리하다’라는 뜻입니다.",
+        "The team must procure replacement parts before Friday.",
+        "팀은 금요일 전에 교체 부품을 조달해야 합니다."
+      ],
+      [
+        "Codify",
+        "규칙이나 절차를 명문화하다",
+        "code는 ‘법전이나 규칙집’, -ify는 ‘~하게 만들다’라는 뜻입니다.",
+        "We should codify our refund policy before training the new team.",
+        "새 팀을 교육하기 전에 환불 정책을 명문화해야 합니다."
+      ],
+      [
+        "Itemize",
+        "항목별로 적다",
+        "item은 ‘항목’, -ize는 ‘~하게 하다’라는 뜻을 더합니다.",
+        "Please itemize every expense on the invoice.",
+        "청구서에 비용을 빠짐없이 항목별로 적어 주세요."
+      ],
+      [
+        "Replenishment",
+        "재고나 물자의 보충",
+        "replenish에 동작이나 결과를 나타내는 -ment를 붙인 말입니다.",
+        "Automatic replenishment keeps common parts in stock.",
+        "자동 보충 덕분에 자주 쓰는 부품의 재고가 유지됩니다."
+      ],
+      [
+        "Solvency",
+        "지급 능력",
+        "solvent의 뿌리인 라틴어 solvere는 ‘풀다, 빚을 갚다’입니다.",
+        "The auditors assessed the company's solvency before the sale.",
+        "감사인들은 매각 전에 회사의 지급 능력을 평가했습니다."
+      ],
+      [
+        "Recourse",
+        "문제를 해결하기 위해 의지할 수단",
+        "라틴어 recurrere는 ‘다시 달리다, 되돌아가다’라는 뜻입니다.",
+        "The warranty gives us recourse if the repair fails.",
+        "수리가 실패하면 보증을 통해 구제받을 수 있습니다."
+      ]
+    ],
+    "kids": {
+      "1-2": [
+        [
+          "Mitten",
+          "벙어리장갑",
+          "🧤",
+          "I lost one mitten."
+        ],
+        [
+          "Lid",
+          "뚜껑",
+          "🫙",
+          "Put the lid on the jar."
+        ],
+        [
+          "Crayon",
+          "크레용",
+          "🖍️",
+          "I draw with a red crayon."
+        ],
+        [
+          "Napkin",
+          "냅킨",
+          "🍽️",
+          "I need a napkin."
+        ],
+        [
+          "Wagon",
+          "작은 수레",
+          "🛒",
+          "We pull the wagon."
+        ],
+        [
+          "Latch",
+          "빗장",
+          "🚪",
+          "Lift the latch to open the gate."
+        ],
+        [
+          "Honk",
+          "경적을 울리다",
+          "🚗",
+          "Do not honk near the school."
+        ],
+        [
+          "Plum",
+          "자두",
+          "🍑",
+          "The plum is sweet."
+        ],
+        [
+          "Stomp",
+          "발을 쿵 구르다",
+          "👣",
+          "We stomp our feet."
+        ],
+        [
+          "Apron",
+          "앞치마",
+          "🧑‍🍳",
+          "Dad wears an apron."
+        ]
+      ],
+      "3-4": [
+        [
+          "Tadpole",
+          "올챙이",
+          "🐸",
+          "A tadpole swam under the leaf."
+        ],
+        [
+          "Moss",
+          "이끼",
+          "🌿",
+          "Soft moss covered the rock."
+        ],
+        [
+          "Comet",
+          "혜성",
+          "☄️",
+          "We saw a comet in the night sky."
+        ],
+        [
+          "Dune",
+          "모래 언덕",
+          "🏜️",
+          "The wind pushed sand up the dune."
+        ],
+        [
+          "Dew",
+          "이슬",
+          "💧",
+          "Dew made the grass wet in the morning."
+        ],
+        [
+          "Larva",
+          "애벌레",
+          "🐛",
+          "We watched a larva crawl across the leaf."
+        ],
+        [
+          "Basalt",
+          "현무암",
+          "🪨",
+          "The trail crossed a field of dark basalt."
+        ],
+        [
+          "Gust",
+          "갑자기 부는 강한 바람",
+          "💨",
+          "A gust blew my cap away."
+        ],
+        [
+          "Perch",
+          "앉을 곳에 내려앉다",
+          "🐦",
+          "The small birds perch on a fence."
+        ],
+        [
+          "Creek",
+          "작은 개울",
+          "🏞️",
+          "We crossed the creek on a wooden bridge."
+        ]
+      ],
+      "5-6": [
+        [
+          "Municipality",
+          "지방 자치 단체",
+          "🏙️",
+          "The municipality opened a new public library."
+        ],
+        [
+          "Literacy",
+          "읽고 쓰는 능력",
+          "📚",
+          "The library offers free literacy classes."
+        ],
+        [
+          "Salinity",
+          "염도",
+          "🌊",
+          "We measured the salinity of water from the bay."
+        ],
+        [
+          "Conductivity",
+          "전도성",
+          "🔬",
+          "We compared the conductivity of copper and plastic in a simple circuit."
+        ],
+        [
+          "Electorate",
+          "선거권이 있는 유권자 전체",
+          "🗳️",
+          "The candidates explained their plans to the electorate."
+        ],
+        [
+          "Census",
+          "인구 조사",
+          "📊",
+          "A census tells us how many people live in an area."
+        ],
+        [
+          "Subsidy",
+          "보조금",
+          "💰",
+          "The town offered a subsidy to help families buy solar panels."
+        ],
+        [
+          "Equilibrium",
+          "서로 맞서는 힘이 균형을 이룬 상태",
+          "⚖️",
+          "The seesaw reached equilibrium when both sides balanced."
+        ],
+        [
+          "Demography",
+          "인구의 규모와 구성을 연구하는 학문",
+          "📊",
+          "Demography helps planners understand why a town needs more schools."
+        ],
+        [
+          "Arbitration",
+          "중재",
+          "⚖️",
+          "The neighbors chose arbitration to settle the dispute."
+        ]
+      ]
+    },
+    "story": {
+      "title": "A Fair Plan for the Repair Budget",
+      "topic": "프로젝트",
+      "words": [
+        "Procure",
+        "Itemize",
+        "Amortize",
+        "Diversify",
+        "Codify"
+      ],
+      "paragraphs": [
+        "When a pump failed at a small community center, Mina needed to {{Procure}} a replacement before the next swimming class. The first quote looked reasonable, but it combined shipping and installation in one figure. Mina asked the supplier to {{Itemize}} those charges. She also checked whether the center could {{Amortize}} the cost of the new equipment rather than charge it all to one month's budget.",
+        "The team decided to {{Diversify}} its list of suppliers so it could compare prices the next time a part failed. Before sending the order, Mina decided to {{Codify}} the purchasing steps in a short guide. She included a reminder to confirm the delivery date in writing so staff could make plans to reopen safely."
+      ],
+      "translation": "작은 주민센터의 펌프가 고장 나자 미나는 다음 수영 수업 전에 교체품을 조달해야 했다. 첫 견적은 합리적으로 보였지만 배송비와 설치비가 한 금액으로 묶여 있었다. 미나는 공급업체에 비용을 항목별로 적어 달라고 요청했다. 또한 새 장비 비용을 한 달 예산에 전부 반영하는 대신 여러 기간에 걸쳐 상각할 수 있는지 확인했다.\n\n팀은 다음에 부품이 고장 나면 가격을 비교할 수 있도록 공급업체 목록을 다각화하기로 했다. 미나는 주문서를 보내기 전에 구매 절차를 짧은 안내서에 정리해 명문화하기로 했다. 직원들이 안전하게 재개관할 계획을 세울 수 있도록 납품 날짜를 서면으로 확인하라는 내용도 넣었다."
+    }
+  },
+  "2026-12-01": {
+    "adult": [
+      [
+        "Accrue",
+        "시간이 지나면서 쌓이다",
+        "라틴어 accrescere는 ‘자라나다, 늘어나다’라는 뜻입니다.",
+        "Interest will accrue until we pay the balance.",
+        "잔액을 갚을 때까지 이자가 쌓입니다."
+      ],
+      [
+        "Divest",
+        "자산이나 사업을 매각하다",
+        "vest는 옷을 입히거나 권리를 부여한다는 뜻이 있으며, divest는 이를 벗기거나 처분한다는 뜻으로 쓰입니다.",
+        "The company plans to divest its retail division.",
+        "회사는 소매 부문을 매각할 계획입니다."
+      ],
+      [
+        "Appraise",
+        "가치나 상태를 평가하다",
+        "고대 프랑스어의 ‘값을 매기다’라는 표현에서 유래했습니다.",
+        "We asked a specialist to appraise the equipment.",
+        "장비의 가치를 평가해 달라고 전문가에게 요청했습니다."
+      ],
+      [
+        "Disburse",
+        "자금을 지급하다",
+        "프랑스어 bourse는 ‘돈주머니’입니다. disburse는 돈주머니에서 돈을 꺼내 지급하는 뜻입니다.",
+        "Finance will disburse the grant after the audit.",
+        "재무팀은 감사가 끝나면 지원금을 지급할 것입니다."
+      ],
+      [
+        "Insolvency",
+        "지급 불능",
+        "in-은 ‘~이 아닌’, solvency는 ‘지급 능력’입니다.",
+        "The court reviewed the supplier's insolvency filing.",
+        "법원은 공급업체가 낸 지급 불능 신청서를 검토했습니다."
+      ],
+      [
+        "Repatriate",
+        "자금이나 인력을 본국으로 돌려보내다",
+        "re-는 ‘다시’, 라틴어 patria는 ‘조국’입니다.",
+        "The company wants to repatriate its overseas earnings.",
+        "회사는 해외 수익을 본국으로 가져오려 합니다."
+      ],
+      [
+        "Harmonize",
+        "규정이나 기준을 서로 맞추다",
+        "그리스어 harmonia는 ‘결합, 조화’를 뜻하며, -ize는 ‘~하게 하다’입니다.",
+        "The two offices decided to harmonize their hiring policies.",
+        "두 사무소는 채용 정책을 서로 맞추기로 했습니다."
+      ],
+      [
+        "Waive",
+        "요금이나 조건을 면제하다",
+        "프랑스어를 거쳐 들어온 말로, 권리나 요구를 내려놓는다는 뜻으로 발전했습니다.",
+        "The hotel agreed to waive the cancellation fee.",
+        "호텔은 취소 수수료를 면제하기로 했습니다."
+      ],
+      [
+        "Forfeit",
+        "규정에 따라 권리나 금액을 잃다",
+        "고대 프랑스어에서 ‘잘못된 행위’라는 뜻으로 쓰이다가, 그 결과로 무엇을 잃는다는 뜻이 생겼습니다.",
+        "Tenants may forfeit their deposit if they cancel late.",
+        "세입자가 늦게 취소하면 보증금을 잃을 수 있습니다."
+      ],
+      [
+        "Remittance",
+        "송금액 또는 송금",
+        "remit은 ‘돈을 보내다’, -ance는 행위나 그 결과를 나타냅니다.",
+        "We received the final remittance on Monday.",
+        "우리는 월요일에 마지막 송금액을 받았습니다."
+      ]
+    ],
+    "kids": {
+      "1-2": [
+        [
+          "Tray",
+          "쟁반",
+          "🍽️",
+          "Put your cup on the tray."
+        ],
+        [
+          "Spool",
+          "실패, 실을 감는 통",
+          "🧵",
+          "She picked up a spool of thread."
+        ],
+        [
+          "Whisk",
+          "거품기",
+          "🥣",
+          "I mix the eggs with a whisk."
+        ],
+        [
+          "Flap",
+          "날개를 퍼덕이다",
+          "🐦",
+          "The birds flap their wings."
+        ],
+        [
+          "Rake",
+          "갈퀴",
+          "🍂",
+          "We use a rake to gather leaves."
+        ],
+        [
+          "Mop",
+          "대걸레",
+          "🧹",
+          "I need a mop for the wet floor."
+        ],
+        [
+          "Pail",
+          "작은 양동이",
+          "🪣",
+          "Fill the pail with sand."
+        ],
+        [
+          "Bib",
+          "턱받이",
+          "👶",
+          "My baby brother wears a bib."
+        ],
+        [
+          "Snore",
+          "코를 골다",
+          "😴",
+          "The dog can snore loudly."
+        ],
+        [
+          "Acorn",
+          "도토리",
+          "🌰",
+          "A squirrel found an acorn."
+        ]
+      ],
+      "3-4": [
+        [
+          "Estuary",
+          "강물과 바닷물이 만나는 하구",
+          "🌊",
+          "The river widens into an estuary near the sea."
+        ],
+        [
+          "Lichen",
+          "지의류",
+          "🪨",
+          "We found pale green lichen on the wall."
+        ],
+        [
+          "Reef",
+          "물속에서 솟아오른 암초",
+          "🪸",
+          "Colorful fish swam around the reef."
+        ],
+        [
+          "Magma",
+          "마그마",
+          "🌋",
+          "Hot magma rose beneath the volcano."
+        ],
+        [
+          "Bedrock",
+          "토양 아래에 깔린 단단한 암반",
+          "⛰️",
+          "The builders dug until they reached bedrock."
+        ],
+        [
+          "Thaw",
+          "얼었던 것이 녹다",
+          "🧊",
+          "The lake will thaw in spring."
+        ],
+        [
+          "Lagoon",
+          "모래톱이나 산호초로 바다와 나뉜 얕은 물",
+          "🏝️",
+          "We saw a shallow lagoon behind the reef."
+        ],
+        [
+          "Gravel",
+          "자갈",
+          "🪨",
+          "Our bikes rolled slowly over the gravel."
+        ],
+        [
+          "Boulder",
+          "큰 바위",
+          "🪨",
+          "We stood beside a boulder on the trail."
+        ],
+        [
+          "Spore",
+          "포자",
+          "🍄",
+          "A single spore can grow into a new fungus."
+        ]
+      ],
+      "5-6": [
+        [
+          "Monopoly",
+          "한 공급자가 시장을 독점하는 상태",
+          "🏪",
+          "A monopoly can leave buyers with few choices."
+        ],
+        [
+          "Jurisdiction",
+          "법을 적용할 권한이나 그 관할 구역",
+          "⚖️",
+          "This dispute falls within the local court's jurisdiction."
+        ],
+        [
+          "Taxonomy",
+          "생물 등을 분류하는 학문이나 체계",
+          "🧬",
+          "Taxonomy helps scientists group organisms by shared features."
+        ],
+        [
+          "Suffrage",
+          "참정권, 특히 선거권",
+          "🗳️",
+          "Many people worked for years to secure universal suffrage."
+        ],
+        [
+          "Referendum",
+          "주요 안건에 관한 국민 또는 주민 투표",
+          "🗳️",
+          "Citizens voted in a referendum on the proposal."
+        ],
+        [
+          "Allegory",
+          "인물이나 사건으로 다른 뜻을 전하는 이야기",
+          "📖",
+          "The class read an allegory about how power can change people."
+        ],
+        [
+          "Inertia",
+          "움직이거나 멈춘 상태가 유지되려는 성질",
+          "🎢",
+          "Inertia keeps a rolling ball moving until a force slows it down."
+        ],
+        [
+          "Osmosis",
+          "반투과성 막을 통한 물의 이동인 삼투",
+          "💧",
+          "Water moved into the plant cells by osmosis."
+        ],
+        [
+          "Diffusion",
+          "입자가 농도가 높은 곳에서 낮은 곳으로 퍼지는 현상",
+          "🔬",
+          "Diffusion spread the food coloring through the water."
+        ],
+        [
+          "Isotope",
+          "양성자 수가 같고 중성자 수가 다른 원소의 형태",
+          "⚛️",
+          "Carbon dating uses a radioactive isotope of carbon."
+        ]
+      ]
+    },
+    "story": {
+      "title": "The Last Invoice Before Moving Day",
+      "topic": "프로젝트",
+      "words": [
+        "Appraise",
+        "Accrue",
+        "Waive",
+        "Disburse",
+        "Remittance"
+      ],
+      "paragraphs": [
+        "A small design studio was preparing to leave its office when the landlord asked it to repair a damaged desk. The manager asked a carpenter to {{Appraise}} the damage, then called the landlord to ask whether late charges would {{Accrue}} during the move. She sent photos and the carpenter's estimate before their call so they could look at the same information.",
+        "After reading the estimate, the landlord agreed to {{Waive}} the late fee if the studio paid for the repair by Friday. The finance assistant checked the invoice and arranged to {{Disburse}} the funds that afternoon. On Monday the landlord confirmed the {{Remittance}}, and the manager saved the receipt with the written agreement before handing back the keys."
+      ],
+      "translation": "작은 디자인 회사가 사무실을 떠날 준비를 하던 중 건물주가 파손된 책상을 수리해 달라고 했다. 매니저는 목수에게 파손 상태와 비용을 평가해 달라고 한 뒤, 이사 중에 연체료가 쌓이는지 건물주에게 전화로 물었다. 같은 자료를 보면서 이야기할 수 있도록 통화 전에 사진과 목수의 견적을 보냈다.\n\n견적을 읽은 건물주는 금요일까지 수리비를 내면 연체료를 면제하겠다고 했다. 재무 담당자는 청구서를 확인하고 그날 오후에 자금을 지급하도록 처리했다. 월요일에 건물주가 송금액을 확인했고, 매니저는 열쇠를 돌려주기 전에 영수증을 서면 합의서와 함께 보관했다."
+    }
+  }
+}

@@ -2009,6 +2009,61 @@
           "Social system"
         ]
       }
+    },
+    {
+      "date": "2026-11-30",
+      "type": "validated",
+      "adult": [
+        "Amortize",
+        "Decentralize",
+        "Diversify",
+        "Underwrite",
+        "Procure",
+        "Codify",
+        "Itemize",
+        "Replenishment",
+        "Solvency",
+        "Recourse"
+      ],
+      "kids": {
+        "1-2": [
+          "Mitten",
+          "Lid",
+          "Crayon",
+          "Napkin",
+          "Wagon",
+          "Latch",
+          "Honk",
+          "Plum",
+          "Stomp",
+          "Apron"
+        ],
+        "3-4": [
+          "Tadpole",
+          "Moss",
+          "Comet",
+          "Dune",
+          "Dew",
+          "Larva",
+          "Basalt",
+          "Gust",
+          "Perch",
+          "Creek"
+        ],
+        "5-6": [
+          "Municipality",
+          "Literacy",
+          "Salinity",
+          "Conductivity",
+          "Electorate",
+          "Census",
+          "Subsidy",
+          "Equilibrium",
+          "Demography",
+          "Arbitration"
+        ]
+      },
+      "story": "A Fair Plan for the Repair Budget"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
