@@ -554,5 +554,561 @@
       ],
       "translation": "작은 디자인 회사가 사무실을 떠날 준비를 하던 중 건물주가 파손된 책상을 수리해 달라고 했다. 매니저는 목수에게 파손 상태와 비용을 평가해 달라고 한 뒤, 이사 중에 연체료가 쌓이는지 건물주에게 전화로 물었다. 같은 자료를 보면서 이야기할 수 있도록 통화 전에 사진과 목수의 견적을 보냈다.\n\n견적을 읽은 건물주는 금요일까지 수리비를 내면 연체료를 면제하겠다고 했다. 재무 담당자는 청구서를 확인하고 그날 오후에 자금을 지급하도록 처리했다. 월요일에 건물주가 송금액을 확인했고, 매니저는 열쇠를 돌려주기 전에 영수증을 서면 합의서와 함께 보관했다."
     }
+  },
+  "2026-12-02": {
+    "adult": [
+      [
+        "Outsource",
+        "외부 업체에 업무를 맡기다",
+        "out(밖에)과 source(공급처를 찾다)가 결합했습니다.",
+        "We may outsource evening support to a trusted vendor.",
+        "저녁 시간대 고객 지원을 신뢰할 수 있는 업체에 맡길 수도 있습니다."
+      ],
+      [
+        "Enforce",
+        "규정이나 계약을 준수하게 하다",
+        "force는 힘을 뜻하며, enforce는 힘을 써서 규정의 이행을 보장하는 뜻으로 쓰입니다.",
+        "Managers must enforce the new safety policy.",
+        "관리자는 새로운 안전 규정이 지켜지도록 해야 합니다."
+      ],
+      [
+        "Liability",
+        "법적 책임 또는 회계상 부채",
+        "liable은 법적 책임이 있다는 뜻이며, 라틴어 ligare는 ‘묶다’라는 뜻입니다.",
+        "The contract describes our liability for delivery damage.",
+        "계약서에는 배송 중 파손에 대한 우리의 책임이 명시되어 있습니다."
+      ],
+      [
+        "Withhold",
+        "지급·공개해야 할 것을 보류하다",
+        "with는 이 단어에서 ‘뒤로’, hold는 ‘붙들다’라는 뜻입니다.",
+        "The buyer can withhold payment until the inspection is complete.",
+        "구매자는 검수가 끝날 때까지 대금 지급을 보류할 수 있습니다."
+      ],
+      [
+        "Leeway",
+        "재량 또는 허용된 여유",
+        "항해에서 배가 바람 아래쪽으로 밀리는 정도를 뜻하던 말입니다.",
+        "The contract gives us some leeway on delivery dates.",
+        "계약상 납품 날짜에 어느 정도 재량이 있습니다."
+      ],
+      [
+        "Collateral",
+        "대출의 담보",
+        "‘나란히 있는’이라는 뜻에서, 대출에 부수적으로 제공하는 담보라는 뜻으로 발전했습니다.",
+        "The bank accepted the equipment as collateral.",
+        "은행은 그 장비를 담보로 인정했습니다."
+      ],
+      [
+        "Hindsight",
+        "일이 지나고 나서야 생긴 통찰",
+        "hind(뒤쪽)와 sight(보기)가 결합한 말입니다.",
+        "In hindsight, we should have tested the backup system sooner.",
+        "돌이켜 보면 백업 시스템을 더 일찍 시험했어야 합니다."
+      ],
+      [
+        "Underfund",
+        "사업에 필요한 자금을 충분히 대지 않다",
+        "under-는 ‘기준보다 적게’, fund는 ‘자금을 대다’라는 뜻입니다.",
+        "We should avoid plans that underfund staff training.",
+        "직원 교육비를 부족하게 잡는 계획은 피해야 합니다."
+      ],
+      [
+        "Rebate",
+        "구매 후 일부를 돌려주는 환급금",
+        "예전에는 금액을 깎거나 줄인다는 뜻으로 쓰였고, 지금은 일부 환급을 뜻합니다.",
+        "The supplier offered a rebate on bulk orders.",
+        "공급업체는 대량 주문에 대한 환급금을 제안했습니다."
+      ],
+      [
+        "Exempt",
+        "규정이나 의무에서 면제하다",
+        "라틴어 eximere는 ‘꺼내다, 제외하다’라는 뜻입니다.",
+        "The policy can exempt small vendors from the reporting rule.",
+        "이 정책은 소규모 공급업체에 보고 규정 적용을 면제할 수 있습니다."
+      ]
+    ],
+    "kids": {
+      "1-2": [
+        [
+          "Broom",
+          "빗자루",
+          "🧹",
+          "Get the broom from the hall."
+        ],
+        [
+          "Wink",
+          "한쪽 눈을 깜빡이다",
+          "😉",
+          "My brother can wink at me."
+        ],
+        [
+          "Peel",
+          "껍질을 벗기다",
+          "🍌",
+          "We peel a banana at lunch."
+        ],
+        [
+          "Drip",
+          "방울져 떨어지다",
+          "💧",
+          "Water can drip from a wet coat."
+        ],
+        [
+          "Wipe",
+          "닦다",
+          "🧽",
+          "Please wipe the table."
+        ],
+        [
+          "Waffle",
+          "와플",
+          "🧇",
+          "I ate a waffle for breakfast."
+        ],
+        [
+          "Toast",
+          "구운 빵",
+          "🍞",
+          "The toast is warm."
+        ],
+        [
+          "Teapot",
+          "찻주전자",
+          "🫖",
+          "The teapot is on the table."
+        ],
+        [
+          "Pouch",
+          "작은 주머니",
+          "👝",
+          "My pencil is in the pouch."
+        ],
+        [
+          "Sled",
+          "썰매",
+          "🛷",
+          "I pull the sled up the hill."
+        ]
+      ],
+      "3-4": [
+        [
+          "Foam",
+          "거품",
+          "🫧",
+          "Foam gathered beside the waterfall."
+        ],
+        [
+          "Fjord",
+          "빙하가 깎은 길고 좁은 만",
+          "🌊",
+          "A boat crossed the narrow fjord."
+        ],
+        [
+          "Torrent",
+          "세차게 흐르는 물줄기",
+          "🌧️",
+          "A torrent rushed down the road after the storm."
+        ],
+        [
+          "Quarry",
+          "돌을 캐내는 채석장",
+          "⛏️",
+          "Workers cut limestone at the quarry."
+        ],
+        [
+          "Delta",
+          "강 하구에 퇴적물이 쌓여 생긴 삼각주",
+          "🏞️",
+          "The river split into channels across the delta."
+        ],
+        [
+          "Shale",
+          "얇은 층으로 갈라지는 셰일",
+          "🪨",
+          "We found a fossil in a piece of shale."
+        ],
+        [
+          "Pumice",
+          "작은 구멍이 많은 가벼운 화산암인 부석",
+          "🌋",
+          "A piece of pumice floated in the bowl."
+        ],
+        [
+          "Canopy",
+          "숲 위쪽에 나뭇가지와 잎이 이룬 층",
+          "🌳",
+          "Monkeys travel through the forest canopy."
+        ],
+        [
+          "Marsh",
+          "풀이 자라는 습지",
+          "🦆",
+          "Ducks nested in the marsh."
+        ],
+        [
+          "Geyser",
+          "뜨거운 물과 증기를 뿜는 간헐천",
+          "♨️",
+          "The geyser sent hot water high into the air."
+        ]
+      ],
+      "5-6": [
+        [
+          "Legislature",
+          "법을 제정하는 입법 기관",
+          "🏛️",
+          "The legislature debated a bill to protect rivers."
+        ],
+        [
+          "Ordinance",
+          "지방 정부가 정하는 조례",
+          "📜",
+          "A local ordinance limits noise at night."
+        ],
+        [
+          "Allusion",
+          "널리 알려진 이야기나 인물을 간접적으로 가리키는 표현",
+          "📖",
+          "The poem contains an allusion to an ancient myth."
+        ],
+        [
+          "Metaphor",
+          "한 대상을 다른 대상에 빗대는 은유",
+          "✍️",
+          "In the poem, a bridge is a metaphor for trust."
+        ],
+        [
+          "Chromosome",
+          "유전 정보를 담은 염색체",
+          "🧬",
+          "A chromosome contains DNA and proteins."
+        ],
+        [
+          "Isobar",
+          "기압이 같은 지점을 연결한 선",
+          "🗺️",
+          "Each isobar connects places with equal air pressure."
+        ],
+        [
+          "Evaporation",
+          "액체가 표면에서 기체로 바뀌는 증발",
+          "☀️",
+          "Evaporation speeds up when warm wind crosses the lake."
+        ],
+        [
+          "Coalition",
+          "공통 목표를 위해 연합한 집단",
+          "🤝",
+          "A coalition of schools proposed a recycling plan."
+        ],
+        [
+          "Correlation",
+          "두 변수가 함께 변하는 관계인 상관관계",
+          "📈",
+          "The graph shows a correlation between sunlight and plant growth."
+        ],
+        [
+          "Causation",
+          "한 사건이 다른 사건의 원인이 되는 관계",
+          "🔬",
+          "The class designed an experiment to test causation."
+        ]
+      ]
+    },
+    "story": {
+      "title": "The Support Contract for Saturday",
+      "topic": "고객 응대",
+      "words": [
+        "Outsource",
+        "Leeway",
+        "Liability",
+        "Enforce",
+        "Withhold"
+      ],
+      "paragraphs": [
+        "A software team wanted to {{Outsource}} Saturday customer support before a new product launch. A local vendor could start next week, but its contract gave it too much {{Leeway}} over response times. The team also asked who would accept {{Liability}} if the vendor accidentally sent a private support record to the wrong customer.",
+        "Before signing, both sides agreed on a two-hour response window and a process for handling private records. The vendor explained how it would {{Enforce}} the rules through training and weekly checks. The team agreed not to {{Withhold}} payment for minor issues as long as the vendor fixed them within the agreed time."
+      ],
+      "translation": "한 소프트웨어 팀은 신제품 출시를 앞두고 토요일 고객 지원을 외부에 맡기려 했다. 지역 업체가 다음 주에 업무를 시작할 수 있었지만, 계약서상 응답 시간에 대한 업체 재량이 지나치게 컸다. 팀은 업체가 실수로 비공개 지원 기록을 다른 고객에게 보냈을 때 누가 법적 책임을 지는지도 물었다.\n\n서명하기 전에 양측은 두 시간 이내에 응답하고 비공개 기록의 처리 절차를 따르기로 했다. 업체는 교육과 주간 점검으로 규정 준수를 어떻게 보장할지 설명했다. 업체가 사소한 문제를 합의한 시간 안에 해결하는 한 팀은 대금 지급을 보류하지 않기로 했다."
+    }
+  },
+  "2026-12-03": {
+    "adult": [
+      [
+        "Depreciate",
+        "자산 가치가 시간이 지나며 떨어지다",
+        "라틴어 pretium은 ‘값’이라는 뜻입니다. de-는 여기서 감소를 나타냅니다.",
+        "Vehicles depreciate quickly in the first few years.",
+        "차량의 가치는 처음 몇 년 동안 빠르게 떨어집니다."
+      ],
+      [
+        "Liquidate",
+        "자산을 팔아 현금화하다",
+        "liquid는 ‘액체’라는 뜻입니다. 쉽게 움직일 수 있는 현금으로 바꾼다는 이미지입니다.",
+        "The owner decided to liquidate unused inventory.",
+        "사업주는 사용하지 않는 재고를 현금화하기로 했습니다."
+      ],
+      [
+        "Dividend",
+        "기업 이익 가운데 주주에게 돌아가는 배당금",
+        "라틴어 dividere는 ‘나누다’이며, dividend는 나누어 줄 몫을 뜻합니다.",
+        "The company announced a dividend after a profitable year.",
+        "회사는 이익이 난 해를 마치고 배당금을 발표했습니다."
+      ],
+      [
+        "Shortfall",
+        "필요하거나 기대한 수량보다 모자란 양",
+        "short(부족한)와 fall(떨어지다)이 결합한 말입니다.",
+        "We must explain the revenue shortfall to the board.",
+        "이사회에 매출 부족분을 설명해야 합니다."
+      ],
+      [
+        "Surplus",
+        "필요한 양을 넘는 잉여분",
+        "고대 프랑스어에서 sur(위에)와 plus(더)가 결합한 형태입니다.",
+        "The team used the budget surplus to replace old monitors.",
+        "팀은 예산 잉여분을 사용해 오래된 모니터를 교체했습니다."
+      ],
+      [
+        "Subsidiary",
+        "다른 회사가 지배하는 자회사",
+        "라틴어 subsidium은 ‘지원’이라는 뜻입니다.",
+        "Our subsidiary manages distribution in Canada.",
+        "우리 자회사가 캐나다의 유통을 담당합니다."
+      ],
+      [
+        "Creditor",
+        "돈을 받을 권리가 있는 채권자",
+        "라틴어 credere는 ‘믿다’라는 뜻입니다. 신뢰를 전제로 돈을 빌려주는 사람과 연결됩니다.",
+        "The creditor agreed to a longer repayment period.",
+        "채권자는 상환 기간을 늘리는 데 동의했습니다."
+      ],
+      [
+        "Debtor",
+        "돈을 갚아야 할 채무자",
+        "라틴어 debere는 ‘빚지다’라는 뜻입니다.",
+        "The debtor proposed a monthly payment plan.",
+        "채무자는 매달 분할 상환하는 계획을 제안했습니다."
+      ],
+      [
+        "Overrun",
+        "계획한 비용이나 기간을 초과한 양",
+        "over(넘어)와 run(달리다)을 합친 말입니다.",
+        "A cost overrun delayed approval of the next project.",
+        "비용 초과로 다음 사업의 승인이 미뤄졌습니다."
+      ],
+      [
+        "Severance",
+        "고용 종료에 따라 지급되는 보상금",
+        "sever는 ‘자르다, 끊다’라는 뜻이며, severance는 고용 관계의 종료에서도 쓰입니다.",
+        "Employees asked how severance would be calculated.",
+        "직원들은 퇴직 보상금이 어떻게 산정되는지 물었습니다."
+      ]
+    ],
+    "kids": {
+      "1-2": [
+        [
+          "Snail",
+          "달팽이",
+          "🐌",
+          "A snail crossed the path."
+        ],
+        [
+          "Claw",
+          "동물의 발톱",
+          "🐾",
+          "The cat lifted one claw."
+        ],
+        [
+          "Scoop",
+          "국자처럼 떠내다",
+          "🥄",
+          "We scoop ice cream into a bowl."
+        ],
+        [
+          "Snout",
+          "동물의 튀어나온 코와 입",
+          "🐷",
+          "The pig has a muddy snout."
+        ],
+        [
+          "Ladle",
+          "국자",
+          "🥣",
+          "Dad filled the ladle with soup."
+        ],
+        [
+          "Quilt",
+          "천을 누벼 만든 이불",
+          "🛏️",
+          "The quilt kept my feet warm."
+        ],
+        [
+          "Moth",
+          "나방",
+          "🦋",
+          "A moth flew toward the light."
+        ],
+        [
+          "Beak",
+          "새의 부리",
+          "🐦",
+          "The bird held a seed in its beak."
+        ],
+        [
+          "Twig",
+          "잔가지",
+          "🌿",
+          "I picked up a dry twig."
+        ],
+        [
+          "Stump",
+          "나무를 베고 남은 그루터기",
+          "🪵",
+          "We sat on a tree stump."
+        ]
+      ],
+      "3-4": [
+        [
+          "Brine",
+          "소금기가 강한 물",
+          "🫙",
+          "The cucumbers soaked in brine overnight."
+        ],
+        [
+          "Flake",
+          "아주 작고 얇은 조각",
+          "❄️",
+          "A flake of snow melted on my glove."
+        ],
+        [
+          "Ravine",
+          "좁고 깊게 팬 골짜기",
+          "🏞️",
+          "A footbridge crossed the ravine."
+        ],
+        [
+          "Whirlpool",
+          "빠르게 빙빙 도는 물살",
+          "🌀",
+          "The current formed a whirlpool below the falls."
+        ],
+        [
+          "Hail",
+          "작은 얼음 덩어리로 떨어지는 우박",
+          "🌨️",
+          "Hail bounced off the roof."
+        ],
+        [
+          "Savanna",
+          "나무가 드문 열대 초원",
+          "🦒",
+          "Giraffes looked for food on the savanna."
+        ],
+        [
+          "Plateau",
+          "높고 평평한 지형인 고원",
+          "⛰️",
+          "We reached the plateau just before sunset."
+        ],
+        [
+          "Caldera",
+          "화산 꼭대기가 무너지며 생긴 큰 함몰 지형",
+          "🌋",
+          "A deep lake filled the caldera."
+        ],
+        [
+          "Humus",
+          "동식물이 분해되어 생긴 흙 속의 유기물",
+          "🌱",
+          "Humus helps the garden soil hold water."
+        ],
+        [
+          "Mussel",
+          "홍합",
+          "🐚",
+          "A mussel clung tightly to the rock."
+        ]
+      ],
+      "5-6": [
+        [
+          "Alkalinity",
+          "산을 중화할 수 있는 물의 능력",
+          "🧪",
+          "The team measured the alkalinity of the aquarium water."
+        ],
+        [
+          "Polymer",
+          "작은 단위가 반복되어 연결된 고분자",
+          "🧬",
+          "Many bottles are made from a synthetic polymer."
+        ],
+        [
+          "Convection",
+          "액체나 기체가 이동하며 열을 전달하는 대류",
+          "♨️",
+          "Convection carries warm air toward the ceiling."
+        ],
+        [
+          "Fission",
+          "원자핵이 더 작은 핵으로 쪼개지는 핵분열",
+          "⚛️",
+          "A lesson on fission explained how some power plants produce heat."
+        ],
+        [
+          "Solubility",
+          "물질이 용매에 녹을 수 있는 정도인 용해도",
+          "🧂",
+          "Temperature can change the solubility of salt in water."
+        ],
+        [
+          "Buoyancy",
+          "물체를 위로 밀어 올리는 유체의 성질",
+          "🛟",
+          "Buoyancy helps the empty bottle stay afloat."
+        ],
+        [
+          "Combustion",
+          "물질이 산소와 빠르게 반응해 열을 내는 연소",
+          "🔥",
+          "Combustion releases heat when dry wood burns."
+        ],
+        [
+          "Decomposer",
+          "죽은 생물의 유기물을 분해하는 생물",
+          "🍄",
+          "A fungus can act as a decomposer in the forest."
+        ],
+        [
+          "Monoculture",
+          "한 종류의 작물만 넓게 재배하는 단일 재배",
+          "🌾",
+          "Plant disease can spread quickly through a monoculture."
+        ],
+        [
+          "Preservation",
+          "가치 있는 물건이나 환경을 지켜 두는 보존",
+          "🏛️",
+          "The museum raised money for the preservation of old photographs."
+        ]
+      ]
+    },
+    "story": {
+      "title": "A Smaller Warehouse and a Tighter Budget",
+      "topic": "데이터 분석",
+      "words": [
+        "Shortfall",
+        "Surplus",
+        "Liquidate",
+        "Depreciate",
+        "Subsidiary"
+      ],
+      "paragraphs": [
+        "A retailer discovered a budget {{Shortfall}} after its warehouse rent went up. The operations team studied the stock report and found a {{Surplus}} of older display units. Instead of renting another room for them, the warehouse manager proposed selling the extra units over the next month and using the proceeds to cover part of the rent increase.",
+        "Finance agreed that the company should {{Liquidate}} the units while stores still wanted them, since equipment can {{Depreciate}} quickly once a replacement model is available. Before sending invitations to outside buyers, the manager asked a {{Subsidiary}} whether it needed any of the units for a new store. That check helped the group avoid buying the same equipment twice."
+      ],
+      "translation": "한 소매업체는 창고 임대료가 오르자 예산에 부족분이 생긴 것을 발견했다. 운영팀은 재고 보고서를 살펴보고 오래된 전시 장비가 필요 이상으로 남아 있다는 사실을 확인했다. 창고 관리자는 장비를 보관할 공간을 더 빌리는 대신 다음 달에 남는 장비를 팔고, 그 수익으로 임대료 인상분 일부를 충당하자고 제안했다.\n\n재무팀은 후속 모델이 나오면 장비의 가치가 빠르게 떨어질 수 있으니 매장에서 아직 필요로 할 때 현금화하자는 데 동의했다. 관리자는 외부 구매자에게 안내를 보내기 전에 자회사에 새 매장에 쓸 장비가 필요한지 물었다. 이 확인 덕분에 회사는 같은 장비를 두 번 사는 일을 피했다."
+    }
   }
 }

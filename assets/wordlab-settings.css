@@ -103,3 +103,38 @@ html[data-wl-theme="dark"] body { background: #191625 !important; color: #f3edf9
 .vocab-history-item summary { cursor: pointer; }
 .vocab-history-item p { margin: 6px 0 0; overflow-wrap: anywhere; }
 .vocab-history-list { max-height: 26rem; overflow-y: auto; }
+
+.wl-preview-position {
+  display: grid;
+  width: 100%;
+  min-height: 122px;
+  gap: 6px;
+  align-content: var(--wl-place, center);
+}
+.wl-preview-example { width: 100%; }
+[data-wl-placement="upper"] { --wl-place: start; }
+[data-wl-placement="middle"] { --wl-place: center; }
+[data-wl-placement="lower"] { --wl-place: end; }
+[data-wl-alignment="left"] { --wl-align: left; }
+[data-wl-alignment="center"] { --wl-align: center; }
+[data-wl-alignment="right"] { --wl-align: right; }
+
+html[data-wl-alignment]:not([data-wl-alignment="default"]) :is(.wl-preview-position,.wl-preview-example,.kids-card-shell .flash :is(.word,.meaning,.sentence)),
+html[data-wl-alignment]:not([data-wl-alignment="default"]) .study-card-shell .card.study-polished :is(.study-main-word,.study-main-meaning,.study-single-example .example-text) {
+  text-align: var(--wl-align) !important;
+}
+html[data-wl-alignment]:not([data-wl-alignment="default"]) .kids-card-shell .flash :is(.word,.meaning,.sentence) {
+  align-self: stretch;
+  justify-content: var(--wl-align);
+  width: 100%;
+}
+html[data-wl-placement]:not([data-wl-placement="default"]) .study-card-shell .card.study-polished .study-main-word,
+html[data-wl-placement]:not([data-wl-placement="default"]) .study-card-shell .card.study-polished:has(.study-back) .study-main-meaning {
+  display: grid !important;
+  align-content: safe var(--wl-place);
+  height: 30% !important;
+  max-height: 30% !important;
+}
+html[data-wl-placement]:not([data-wl-placement="default"]) .panel .kids-card-shell .flash:not(.quiz-prompt) {
+  justify-content: safe var(--wl-place) !important;
+}
