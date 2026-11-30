@@ -5,6 +5,11 @@ on:
     - cron: "17,43 23 * * *" # 08:17 and 08:43 KST retries
     - cron: "17 0,1 * * *" # 09:17 and 10:17 KST retries
   workflow_dispatch:
+    inputs:
+      verify_generation:
+        description: Check live OpenAI generation without publishing
+        type: boolean
+        default: false
   workflow_call:
   push:
     branches: [main]
@@ -22,7 +27,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish-lesson:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && inputs.verify_generation != true
     runs-on: ubuntu-latest
     timeout-minutes: 23
     steps:
@@ -71,3 +76,24 @@ jobs:
         run: |
           echo "::error::A complete daily lesson was unavailable. Check the generator log and OPENAI_API_KEY configuration."
           exit 1
+  probe-generation:
+    if: github.event_name == 'push' || inputs.verify_generation == true
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install the English headword dictionary
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends wordnet-base
+      - name: Verify unseeded OpenAI generation without publishing
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/add-daily-words.cjs --probe

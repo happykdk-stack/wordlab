@@ -74,9 +74,9 @@ function providers() {
 }
 
 async function generate(usedWords, titles, date) {
-  const lexicon = dictionary();
   const candidates = providers();
-  if (!candidates.length) throw Error('No content generation credential configured');
+  if (!candidates.length) throw Error('OPENAI_API_KEY is missing from GitHub Actions secrets');
+  const lexicon = dictionary();
   const instructions = [
     'Write a bilingual learning lesson. Return JSON with adult, kids and story keys.',
     'adult: exactly 10 rows, each [English headword, Korean workplace meaning, accurate Korean etymology or transparent word-formation note, natural English example, faithful Korean example translation]. Use practical intermediate or advanced American workplace terms.',
@@ -88,6 +88,7 @@ async function generate(usedWords, titles, date) {
     'Do not use these existing story titles: ' + [...titles].slice(-80).join('; '),
     'Do not use any of these existing headwords: ' + [...usedWords].filter(word => headword.test(word)).join(', ')
   ];
+  let lastError;
   for (const {url, token, model} of candidates) {
     let correction = '';
     for (let attempt = 1; attempt <= 3; attempt++) {
@@ -101,20 +102,23 @@ async function generate(usedWords, titles, date) {
             messages: [{role: 'user', content: [...instructions, correction].join('\n')}]
           })
         });
-        if ([401, 402, 403, 404, 429].includes(response.status)) {
-          console.warn(model + ' unavailable (HTTP ' + response.status + ')');
-          break;
-        }
-        if (!response.ok) throw Error('HTTP ' + response.status);
         const result = await response.json();
+        if (!response.ok) {
+          const rawCode = result.error?.code;
+          const code = typeof rawCode === 'string' && /^[a-z0-9_]{1,64}$/i.test(rawCode) ? ' ' + rawCode : '';
+          lastError = 'OpenAI HTTP ' + response.status + code;
+          if ([401, 402, 403, 404].includes(response.status) || rawCode === 'insufficient_quota') break;
+          throw Error(lastError);
+        }
         return verifyLesson(JSON.parse(result.choices[0].message.content), date, usedWords, titles, lexicon);
       } catch (error) {
-        console.warn(model + ' attempt ' + attempt + ': ' + error.message);
+        lastError = error.message;
+        console.warn(model + ' attempt ' + attempt + ': ' + lastError);
         correction = 'Fix the previous validation error and regenerate a complete batch: ' + error.message;
       }
     }
   }
-  throw Error(date + ': no validated 40-word lesson with a story was generated');
+  throw Error(date + ': generation failed · ' + (lastError || 'no valid response'));
 }
 
 async function main() {
@@ -128,6 +132,17 @@ async function main() {
   const {original, stories} = loadStories(storyJS);
   const titles = new Set(stories.map(story => key(story.title)));
   const seen = new Set([...adult.data, ...grades.flatMap(grade => kids.data[grade])].map(row => key(row[0])));
+  if (process.argv.includes('--probe')) {
+    let unseeded = today;
+    while (seeds[unseeded] || history.history.some(record => record.type === 'validated' && record.date === unseeded)) unseeded = nextDay(unseeded);
+    for (const seed of Object.values(seeds)) {
+      for (const row of [...seed.adult, ...grades.flatMap(grade => seed.kids[grade])]) seen.add(key(row[0]));
+      titles.add(key(seed.story.title));
+    }
+    await generate(seen, titles, unseeded);
+    console.log(unseeded + ': live OpenAI generation validated 10 adult + 30 Kids single headwords and one story. No content published.');
+    return;
+  }
   const pending = [];
   for (let date = start; date <= today; date = nextDay(date)) {
     if (!history.history.some(record => record.date === date && record.type === 'validated')) pending.push(date);
@@ -176,5 +191,9 @@ async function main() {
   if (failure) process.exitCode = 1;
 }
 
-if (require.main === module) main().catch(error => { console.error(error.message); process.exitCode = 1; });
+if (require.main === module) main().catch(error => {
+  const message = error.message.replace(/[\r\n]+/g, ' ').replace(/%/g, '%25');
+  console.error(process.env.GITHUB_ACTIONS === 'true' ? '::error title=WordLab generation::' + message : error.message);
+  process.exitCode = 1;
+});
 module.exports = {grades, key, parseData, verifyLesson};
