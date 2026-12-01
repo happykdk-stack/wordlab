@@ -37,9 +37,10 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
-  "lastUpdatedKST": "2026-11-30",
+  "lastUpdatedKST": "2026-12-01",
   "history": [
     {
       "date": "2026-10-25",
@@ -2064,6 +2065,61 @@
         ]
       },
       "story": "A Fair Plan for the Repair Budget"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "validated",
+      "adult": [
+        "Accrue",
+        "Divest",
+        "Appraise",
+        "Disburse",
+        "Insolvency",
+        "Repatriate",
+        "Harmonize",
+        "Waive",
+        "Forfeit",
+        "Remittance"
+      ],
+      "kids": {
+        "1-2": [
+          "Tray",
+          "Spool",
+          "Whisk",
+          "Flap",
+          "Rake",
+          "Mop",
+          "Pail",
+          "Bib",
+          "Snore",
+          "Acorn"
+        ],
+        "3-4": [
+          "Estuary",
+          "Lichen",
+          "Reef",
+          "Magma",
+          "Bedrock",
+          "Thaw",
+          "Lagoon",
+          "Gravel",
+          "Boulder",
+          "Spore"
+        ],
+        "5-6": [
+          "Monopoly",
+          "Jurisdiction",
+          "Taxonomy",
+          "Suffrage",
+          "Referendum",
+          "Allegory",
+          "Inertia",
+          "Osmosis",
+          "Diffusion",
+          "Isotope"
+        ]
+      },
+      "story": "The Last Invoice Before Moving Day"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
