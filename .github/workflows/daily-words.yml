@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       verify_generation:
-        description: Check live OpenAI generation without publishing
+        description: Check live Gemini Free Tier generation without publishing
         type: boolean
         default: false
   workflow_call:
@@ -45,7 +45,7 @@ jobs:
         id: lesson
         continue-on-error: true
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/add-daily-words.cjs
       - name: Validate JavaScript and cross-check published data
         run: node --experimental-vm-modules scripts/verify-wordlab.cjs
@@ -74,10 +74,10 @@ jobs:
       - name: Report incomplete dates
         if: always() && steps.lesson.outcome == 'failure'
         run: |
-          echo "::error::A complete daily lesson was unavailable. Check the generator log and OPENAI_API_KEY configuration."
+          echo "::error::A complete daily lesson was unavailable. Check the generator log and GEMINI_API_KEY and the Gemini Free Tier quota."
           exit 1
   probe-generation:
-    if: github.event_name == 'push' || inputs.verify_generation == true
+    if: inputs.verify_generation == true
     permissions:
       contents: read
     runs-on: ubuntu-latest
@@ -93,7 +93,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends wordnet-base
-      - name: Verify unseeded OpenAI generation without publishing
+      - name: Verify unseeded Gemini Free Tier generation without publishing
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/add-daily-words.cjs --probe

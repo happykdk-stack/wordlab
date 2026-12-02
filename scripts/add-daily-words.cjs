@@ -70,15 +70,11 @@ function verifyLesson(lesson, date, usedWords, titles, lexicon) {
   return {batch, story};
 }
 
-function providers() {
-  return [
-    {url: 'https://api.openai.com/v1/chat/completions', token: process.env.OPENAI_API_KEY, model: 'gpt-4.1-mini'}
-  ].filter(provider => provider.token);
-}
+const FREE_MODEL = 'gemini-3.1-flash-lite';
 
 async function generate(usedWords, titles, date) {
-  const candidates = providers();
-  if (!candidates.length) throw Error('OPENAI_API_KEY is missing from GitHub Actions secrets');
+  const token = process.env.GEMINI_API_KEY;
+  if (!token) throw Error('GEMINI_API_KEY is missing. Add a Google AI Studio key on the Gemini API Free Tier; do not enable billing.');
   const lexicon = dictionary();
   const instructions = [
     'Write a bilingual learning lesson. Return JSON with adult, kids and story keys.',
@@ -91,37 +87,37 @@ async function generate(usedWords, titles, date) {
     'Do not use these existing story titles: ' + [...titles].slice(-80).join('; '),
     'Do not use any of these existing headwords: ' + [...usedWords].filter(word => headword.test(word)).join(', ')
   ];
+  let correction = '';
   let lastError;
-  for (const {url, token, model} of candidates) {
-    let correction = '';
-    for (let attempt = 1; attempt <= 3; attempt++) {
-      try {
-        const response = await fetch(url, {
-          method: 'POST',
-          signal: AbortSignal.timeout(120_000),
-          headers: {Authorization: 'Bearer ' + token, 'Content-Type': 'application/json'},
-          body: JSON.stringify({
-            model, temperature: 0.65, response_format: {type: 'json_object'},
-            messages: [{role: 'user', content: [...instructions, correction].join('\n')}]
-          })
-        });
-        const result = await response.json();
-        if (!response.ok) {
-          const rawCode = result.error?.code;
-          const code = typeof rawCode === 'string' && /^[a-z0-9_]{1,64}$/i.test(rawCode) ? ' ' + rawCode : '';
-          lastError = 'OpenAI HTTP ' + response.status + code;
-          if ([401, 402, 403, 404].includes(response.status) || rawCode === 'insufficient_quota') break;
-          throw Error(lastError);
-        }
-        return verifyLesson(JSON.parse(result.choices[0].message.content), date, usedWords, titles, lexicon);
-      } catch (error) {
-        lastError = error.message;
-        console.warn(model + ' attempt ' + attempt + ': ' + lastError);
-        correction = 'Fix the previous validation error and regenerate a complete batch: ' + error.message;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const response = await fetch('https://generativelanguage.googleapis.com/v1beta/models/' + FREE_MODEL + ':generateContent', {
+        method: 'POST',
+        signal: AbortSignal.timeout(120_000),
+        headers: {'x-goog-api-key': token, 'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          contents: [{role: 'user', parts: [{text: [...instructions, correction].join('\\n')}]}],
+          generationConfig: {temperature: 0.65, responseMimeType: 'application/json', maxOutputTokens: 8192}
+        })
+      });
+      const result = await response.json();
+      if (!response.ok) {
+        const rawStatus = result.error?.status;
+        const safeStatus = typeof rawStatus === 'string' && /^[A-Z_]{1,64}$/.test(rawStatus) ? ' ' + rawStatus : '';
+        lastError = 'Gemini Free Tier HTTP ' + response.status + safeStatus;
+        if ([400, 401, 403, 404, 429].includes(response.status)) break;
+        throw Error(lastError);
       }
+      const text = result.candidates?.[0]?.content?.parts?.map(part => part.text || '').join('');
+      if (!text) throw Error('Gemini returned no lesson text');
+      return verifyLesson(JSON.parse(text), date, usedWords, titles, lexicon);
+    } catch (error) {
+      lastError = error.message;
+      console.warn(FREE_MODEL + ' attempt ' + attempt + ': ' + lastError);
+      correction = 'Fix the previous validation error and regenerate a complete batch: ' + error.message;
     }
   }
-  throw Error(date + ': generation failed · ' + (lastError || 'no valid response'));
+  throw Error(date + ': free-tier generation failed; no paid fallback was used · ' + (lastError || 'no valid response'));
 }
 
 async function main() {
@@ -143,7 +139,7 @@ async function main() {
       titles.add(key(seed.story.title));
     }
     await generate(seen, titles, unseeded);
-    console.log(unseeded + ': live OpenAI generation validated 10 adult + 30 Kids single headwords and one story. No content published.');
+    console.log(unseeded + ': live Gemini Free Tier generation validated 10 adult + 30 Kids single headwords and one story. No content published.');
     return;
   }
   const pending = [];
