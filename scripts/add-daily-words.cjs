@@ -70,7 +70,7 @@ function verifyLesson(lesson, date, usedWords, titles, lexicon) {
   return {batch, story};
 }
 
-const FREE_MODEL = 'gemini-3.1-flash-lite';
+const FREE_MODEL = 'gemini-3.8-flash';
 
 async function generate(usedWords, titles, date) {
   const token = process.env.GEMINI_API_KEY;
@@ -124,7 +124,12 @@ async function generate(usedWords, titles, date) {
       }
       const text = result.candidates?.[0]?.content?.parts?.map(part => part.text || '').join('');
       if (!text) throw Error('Gemini returned no lesson text');
-      return verifyLesson(JSON.parse(text), date, usedWords, titles, lexicon);
+      const lesson = verifyLesson(JSON.parse(text), date, usedWords, titles, lexicon);
+      const allowed = new Set(candidateWords.map(key));
+      for (const group of groups) for (const row of lesson.batch[group]) {
+        if (!allowed.has(key(row[0]))) throw Error(group + ': headword outside unused candidate list ' + row[0]);
+      }
+      return lesson;
     } catch (error) {
       lastError = error.message;
       console.warn(FREE_MODEL + ' attempt ' + attempt + ': ' + lastError);
