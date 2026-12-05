@@ -41,9 +41,10 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
-  "lastUpdatedKST": "2026-12-04",
+  "lastUpdatedKST": "2026-12-05",
   "history": [
     {
       "date": "2026-10-25",
@@ -2288,6 +2289,61 @@
         ]
       },
       "story": "The Integrity Audit"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "validated",
+      "adult": [
+        "elongate",
+        "envoy",
+        "louver",
+        "theatricality",
+        "must",
+        "superscribe",
+        "impregnable",
+        "tough",
+        "provoke",
+        "fragment"
+      ],
+      "kids": {
+        "1-2": [
+          "anthill",
+          "chess",
+          "mudslide",
+          "talent",
+          "sympathy",
+          "punch",
+          "antidote",
+          "personal",
+          "subsist",
+          "unclothed"
+        ],
+        "3-4": [
+          "secure",
+          "scare",
+          "maiden",
+          "decorative",
+          "trend",
+          "blight",
+          "destiny",
+          "erring",
+          "vice",
+          "neediness"
+        ],
+        "5-6": [
+          "deceased",
+          "incessant",
+          "humidify",
+          "journalistic",
+          "itchiness",
+          "nationwide",
+          "alleviation",
+          "shorten",
+          "dissolved",
+          "moody"
+        ]
+      },
+      "story": "The Architectural Presentation"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
