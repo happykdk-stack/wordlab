@@ -42,9 +42,10 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
-  "lastUpdatedKST": "2026-12-05",
+  "lastUpdatedKST": "2026-12-06",
   "history": [
     {
       "date": "2026-10-25",
@@ -2344,6 +2345,61 @@
         ]
       },
       "story": "The Architectural Presentation"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "validated",
+      "adult": [
+        "dilettante",
+        "voice",
+        "macho",
+        "inhibitor",
+        "frustrate",
+        "midterm",
+        "financier",
+        "shrewd",
+        "tenaciousness",
+        "repel"
+      ],
+      "kids": {
+        "1-2": [
+          "otter",
+          "tinned",
+          "sprites",
+          "camo",
+          "drinking",
+          "jolliness",
+          "unroofed",
+          "spearmint",
+          "fishbone",
+          "awaited"
+        ],
+        "3-4": [
+          "arrangement",
+          "cast",
+          "temperature",
+          "marcher",
+          "considerate",
+          "tizzy",
+          "hundredfold",
+          "rustle",
+          "dreamer",
+          "gambit"
+        ],
+        "5-6": [
+          "correctness",
+          "layup",
+          "weapon",
+          "mocha",
+          "completion",
+          "overkill",
+          "untrue",
+          "facility",
+          "tragic",
+          "cardigan"
+        ]
+      },
+      "story": "The Strategy Shift"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
