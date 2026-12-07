@@ -43,9 +43,10 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
-  "lastUpdatedKST": "2026-12-06",
+  "lastUpdatedKST": "2026-12-07",
   "history": [
     {
       "date": "2026-10-25",
@@ -2400,6 +2401,61 @@
         ]
       },
       "story": "The Strategy Shift"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "validated",
+      "adult": [
+        "enrollee",
+        "unhook",
+        "exploitative",
+        "casually",
+        "tenfold",
+        "extolment",
+        "sloganeering",
+        "adduce",
+        "metallurgy",
+        "morphology"
+      ],
+      "kids": {
+        "1-2": [
+          "axis",
+          "quality",
+          "harmony",
+          "bobby",
+          "grebe",
+          "plunger",
+          "pressing",
+          "tacit",
+          "ventricle",
+          "bravado"
+        ],
+        "3-4": [
+          "sweet",
+          "sung",
+          "showroom",
+          "fluster",
+          "bookcase",
+          "delight",
+          "committee",
+          "newsboy",
+          "boatyard",
+          "horizontal"
+        ],
+        "5-6": [
+          "hello",
+          "magnificent",
+          "warning",
+          "gecko",
+          "transport",
+          "reassurance",
+          "antsy",
+          "crevasse",
+          "palpitate",
+          "wilfully"
+        ]
+      },
+      "story": "The New Internship Policy"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
