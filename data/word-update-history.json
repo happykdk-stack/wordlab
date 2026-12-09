@@ -44,9 +44,11 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
   ],
-  "lastUpdatedKST": "2026-12-07",
+  "lastUpdatedKST": "2026-12-09",
   "history": [
     {
       "date": "2026-10-25",
@@ -2456,6 +2458,117 @@
         ]
       },
       "story": "The New Internship Policy"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "validated",
+      "adult": [
+        "minutes",
+        "accrual",
+        "discrimination",
+        "contender",
+        "burgeon",
+        "standardise",
+        "daylight",
+        "articulately",
+        "socialisation",
+        "whatever"
+      ],
+      "kids": {
+        "1-2": [
+          "hurrying",
+          "lively",
+          "frequent",
+          "machine",
+          "beneath",
+          "flashlight",
+          "browse",
+          "unleash",
+          "masked",
+          "misleading"
+        ],
+        "3-4": [
+          "preface",
+          "curdle",
+          "streak",
+          "dent",
+          "surrounding",
+          "stoop",
+          "heave",
+          "matchup",
+          "schoolroom",
+          "kale"
+        ],
+        "5-6": [
+          "frantic",
+          "path",
+          "woodgrain",
+          "decreed",
+          "bower",
+          "televise",
+          "spectrum",
+          "unarmed",
+          "pedal",
+          "assistance"
+        ]
+      },
+      "story": "The Promotion Review",
+      "backfilledAtKST": "2026-12-09"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "validated",
+      "adult": [
+        "inept",
+        "disrupt",
+        "catalyze",
+        "exculpate",
+        "placid",
+        "stratum",
+        "chartered",
+        "reclassify",
+        "lose",
+        "superhuman"
+      ],
+      "kids": {
+        "1-2": [
+          "wise",
+          "slope",
+          "locate",
+          "stillness",
+          "promising",
+          "wishbone",
+          "scarecrow",
+          "rapidity",
+          "workmanship",
+          "spat"
+        ],
+        "3-4": [
+          "biased",
+          "telegram",
+          "marinate",
+          "tubful",
+          "affordable",
+          "scratch",
+          "ceaseless",
+          "wishful",
+          "murmur",
+          "hideout"
+        ],
+        "5-6": [
+          "depart",
+          "whistling",
+          "brightness",
+          "serve",
+          "blonde",
+          "fund",
+          "walkway",
+          "comfortable",
+          "furrow",
+          "bulb"
+        ]
+      },
+      "story": "The Unexpected Software Glitch"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
