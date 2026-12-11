@@ -46,9 +46,12 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12"
   ],
-  "lastUpdatedKST": "2026-12-09",
+  "lastUpdatedKST": "2026-12-12",
   "history": [
     {
       "date": "2026-10-25",
@@ -2569,6 +2572,173 @@
         ]
       },
       "story": "The Unexpected Software Glitch"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "validated",
+      "adult": [
+        "immeasurable",
+        "survival",
+        "patency",
+        "fogginess",
+        "outcast",
+        "helpmate",
+        "grudge",
+        "underling",
+        "mediocrity",
+        "frustration"
+      ],
+      "kids": {
+        "1-2": [
+          "ending",
+          "wellness",
+          "cursive",
+          "worsen",
+          "sunburst",
+          "unaware",
+          "collision",
+          "flaming",
+          "cote",
+          "wilder"
+        ],
+        "3-4": [
+          "note",
+          "berry",
+          "assist",
+          "propose",
+          "ashore",
+          "beard",
+          "westerly",
+          "foodstuff",
+          "gantry",
+          "prickle"
+        ],
+        "5-6": [
+          "uphill",
+          "coal",
+          "schoolboy",
+          "predictable",
+          "antelope",
+          "humor",
+          "dominant",
+          "karma",
+          "tankard",
+          "aroma"
+        ]
+      },
+      "story": "The Network Restoration",
+      "backfilledAtKST": "2026-12-12"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "validated",
+      "adult": [
+        "interdepend",
+        "inefficiency",
+        "tutor",
+        "indebted",
+        "convincingly",
+        "smoldering",
+        "troop",
+        "site",
+        "restorative",
+        "sponsorship"
+      ],
+      "kids": {
+        "1-2": [
+          "raincoat",
+          "covering",
+          "ninja",
+          "hatched",
+          "blackberry",
+          "chirrup",
+          "highschool",
+          "meltdown",
+          "adorably",
+          "kneecap"
+        ],
+        "3-4": [
+          "love",
+          "shiver",
+          "reading",
+          "info",
+          "linear",
+          "waddle",
+          "phobia",
+          "rarity",
+          "cockpit",
+          "floodlight"
+        ],
+        "5-6": [
+          "fear",
+          "roasted",
+          "hound",
+          "cabinet",
+          "perform",
+          "whiz",
+          "escaped",
+          "pathetic",
+          "splashed",
+          "sills"
+        ]
+      },
+      "story": "The Collaborative Pivot",
+      "backfilledAtKST": "2026-12-12"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "validated",
+      "adult": [
+        "dissociate",
+        "diligently",
+        "mobilize",
+        "unashamedly",
+        "disenchant",
+        "consider",
+        "reformulate",
+        "overbearing",
+        "pulse",
+        "belongings"
+      ],
+      "kids": {
+        "1-2": [
+          "roommate",
+          "loopy",
+          "icebound",
+          "peachy",
+          "coffee",
+          "kapok",
+          "heartily",
+          "chaos",
+          "chorus",
+          "calamity"
+        ],
+        "3-4": [
+          "fine",
+          "hedge",
+          "grit",
+          "subtract",
+          "sleepwalk",
+          "province",
+          "diplomacy",
+          "behaviour",
+          "probing",
+          "bareheaded"
+        ],
+        "5-6": [
+          "problem",
+          "kindle",
+          "align",
+          "shut",
+          "hazard",
+          "awning",
+          "eyeball",
+          "adviser",
+          "retriever",
+          "maternal"
+        ]
+      },
+      "story": "The Morning Strategy Session"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
