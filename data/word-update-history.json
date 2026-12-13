@@ -49,9 +49,10 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
-  "lastUpdatedKST": "2026-12-12",
+  "lastUpdatedKST": "2026-12-13",
   "history": [
     {
       "date": "2026-10-25",
@@ -2739,6 +2740,61 @@
         ]
       },
       "story": "The Morning Strategy Session"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "validated",
+      "adult": [
+        "imprudent",
+        "undynamic",
+        "directionless",
+        "innovator",
+        "scheme",
+        "regiment",
+        "decency",
+        "foiled",
+        "redeem",
+        "nonchalant"
+      ],
+      "kids": {
+        "1-2": [
+          "chocolate",
+          "grandma",
+          "feeling",
+          "caution",
+          "gild",
+          "rummage",
+          "sickle",
+          "bobsled",
+          "germinate",
+          "brill"
+        ],
+        "3-4": [
+          "boxfish",
+          "rippled",
+          "traitor",
+          "tablecloth",
+          "herbage",
+          "worksheet",
+          "guesthouse",
+          "mattress",
+          "scream",
+          "clever"
+        ],
+        "5-6": [
+          "cedar",
+          "treasury",
+          "douse",
+          "tarragon",
+          "polenta",
+          "risky",
+          "area",
+          "brawl",
+          "manageable",
+          "renowned"
+        ]
+      },
+      "story": "The Strategic Pivot"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
