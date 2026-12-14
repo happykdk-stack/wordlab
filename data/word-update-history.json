@@ -50,9 +50,10 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
-  "lastUpdatedKST": "2026-12-13",
+  "lastUpdatedKST": "2026-12-14",
   "history": [
     {
       "date": "2026-10-25",
@@ -2795,6 +2796,61 @@
         ]
       },
       "story": "The Strategic Pivot"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "validated",
+      "adult": [
+        "ambience",
+        "gravitate",
+        "operable",
+        "institutionalize",
+        "merchant",
+        "backbite",
+        "spoil",
+        "reassemble",
+        "modify",
+        "prodigious"
+      ],
+      "kids": {
+        "1-2": [
+          "onion",
+          "difficult",
+          "compress",
+          "pursue",
+          "internet",
+          "cable",
+          "mark",
+          "tepid",
+          "gannet",
+          "puffer"
+        ],
+        "3-4": [
+          "trick",
+          "advised",
+          "class",
+          "blot",
+          "fallen",
+          "reprimand",
+          "scamper",
+          "censor",
+          "pasta",
+          "warren"
+        ],
+        "5-6": [
+          "honey",
+          "echo",
+          "counsel",
+          "coloring",
+          "dustbin",
+          "supplement",
+          "grave",
+          "wine",
+          "logo",
+          "tying"
+        ]
+      },
+      "story": "The Office Renovation Project"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
