@@ -51,9 +51,11 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
   ],
-  "lastUpdatedKST": "2026-12-14",
+  "lastUpdatedKST": "2026-12-16",
   "history": [
     {
       "date": "2026-10-25",
@@ -2851,6 +2853,117 @@
         ]
       },
       "story": "The Office Renovation Project"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "validated",
+      "adult": [
+        "wonk",
+        "sewer",
+        "sheathe",
+        "separately",
+        "rooftop",
+        "lionize",
+        "bookkeeping",
+        "effrontery",
+        "configured",
+        "barricade"
+      ],
+      "kids": {
+        "1-2": [
+          "custody",
+          "haunted",
+          "airline",
+          "sneer",
+          "victorious",
+          "grapefruit",
+          "vinegar",
+          "lettuce",
+          "stallion",
+          "drumbeat"
+        ],
+        "3-4": [
+          "beat",
+          "vary",
+          "gull",
+          "stature",
+          "intake",
+          "happening",
+          "kneeling",
+          "decorated",
+          "tattered",
+          "elder"
+        ],
+        "5-6": [
+          "conflict",
+          "garrison",
+          "worthy",
+          "motionless",
+          "trademark",
+          "fierceness",
+          "occupational",
+          "solar",
+          "excursion",
+          "admonish"
+        ]
+      },
+      "story": "The Infrastructure Upgrade",
+      "backfilledAtKST": "2026-12-16"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "validated",
+      "adult": [
+        "scrub",
+        "batter",
+        "tuck",
+        "distribution",
+        "poised",
+        "system",
+        "remunerative",
+        "inlay",
+        "showstopper",
+        "receptacle"
+      ],
+      "kids": {
+        "1-2": [
+          "tote",
+          "waver",
+          "theft",
+          "restart",
+          "sizable",
+          "rewarding",
+          "deafening",
+          "livelihood",
+          "sprinkling",
+          "devalue"
+        ],
+        "3-4": [
+          "timetable",
+          "defective",
+          "overcoat",
+          "alike",
+          "trifle",
+          "trombone",
+          "immune",
+          "brotherly",
+          "pretending",
+          "infuriate"
+        ],
+        "5-6": [
+          "dream",
+          "dummy",
+          "rational",
+          "gifted",
+          "pepper",
+          "stimulate",
+          "express",
+          "undress",
+          "mohair",
+          "sodium"
+        ]
+      },
+      "story": "The Warehouse Efficiency Initiative"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
