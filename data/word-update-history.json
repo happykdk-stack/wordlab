@@ -56,9 +56,12 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
   ],
-  "lastUpdatedKST": "2026-12-19",
+  "lastUpdatedKST": "2026-12-22",
   "history": [
     {
       "date": "2026-10-25",
@@ -3132,6 +3135,173 @@
         ]
       },
       "story": "The Logistics Procurement Challenge"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "validated",
+      "adult": [
+        "selectively",
+        "rumination",
+        "cloak",
+        "tailwind",
+        "uncontested",
+        "partial",
+        "conclusively",
+        "stably",
+        "measuring",
+        "consternation"
+      ],
+      "kids": {
+        "1-2": [
+          "confess",
+          "hoax",
+          "recap",
+          "fleeting",
+          "hipbone",
+          "crafter",
+          "rampart",
+          "vesper",
+          "abcs",
+          "discolor"
+        ],
+        "3-4": [
+          "drone",
+          "doctor",
+          "windmill",
+          "jellyfish",
+          "mill",
+          "bark",
+          "irritate",
+          "patchy",
+          "humans",
+          "competitor"
+        ],
+        "5-6": [
+          "muddle",
+          "integral",
+          "pecan",
+          "relieved",
+          "audible",
+          "bacon",
+          "math",
+          "petite",
+          "conducting",
+          "metabolism"
+        ]
+      },
+      "story": "The Strategic Meeting",
+      "backfilledAtKST": "2026-12-22"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "validated",
+      "adult": [
+        "factoring",
+        "venue",
+        "misfunction",
+        "observance",
+        "rota",
+        "nullification",
+        "cohort",
+        "generic",
+        "sales",
+        "launch"
+      ],
+      "kids": {
+        "1-2": [
+          "exciting",
+          "stalking",
+          "dapper",
+          "integrated",
+          "earmuff",
+          "elliptical",
+          "declared",
+          "gritty",
+          "sprinkle",
+          "wondrous"
+        ],
+        "3-4": [
+          "cruise",
+          "teamwork",
+          "flight",
+          "spent",
+          "lime",
+          "zinc",
+          "porridge",
+          "glaring",
+          "cure",
+          "daring"
+        ],
+        "5-6": [
+          "decode",
+          "brownish",
+          "magnate",
+          "court",
+          "romp",
+          "dais",
+          "lowered",
+          "corridor",
+          "classics",
+          "painfully"
+        ]
+      },
+      "story": "The Operational Adjustment",
+      "backfilledAtKST": "2026-12-22"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "validated",
+      "adult": [
+        "gutsiness",
+        "hostile",
+        "enervate",
+        "discomfort",
+        "edifying",
+        "treason",
+        "breaking",
+        "redux",
+        "garage",
+        "downing"
+      ],
+      "kids": {
+        "1-2": [
+          "grub",
+          "rotten",
+          "intestine",
+          "hoarsely",
+          "penman",
+          "renter",
+          "stirrup",
+          "pimiento",
+          "reparation",
+          "misrepresent"
+        ],
+        "3-4": [
+          "spreadsheet",
+          "welding",
+          "divert",
+          "wallpaper",
+          "crimson",
+          "chessboard",
+          "mollusc",
+          "immensely",
+          "byproduct",
+          "seller"
+        ],
+        "5-6": [
+          "multimedia",
+          "quadratics",
+          "commemoration",
+          "goalless",
+          "venerate",
+          "fumigant",
+          "shrubby",
+          "knowingly",
+          "complacent",
+          "homemade"
+        ]
+      },
+      "story": "Navigating the Corporate Landscape"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
