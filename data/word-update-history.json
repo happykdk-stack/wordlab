@@ -59,9 +59,10 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
-  "lastUpdatedKST": "2026-12-22",
+  "lastUpdatedKST": "2026-12-23",
   "history": [
     {
       "date": "2026-10-25",
@@ -3302,6 +3303,61 @@
         ]
       },
       "story": "Navigating the Corporate Landscape"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "validated",
+      "adult": [
+        "glowing",
+        "discursive",
+        "insurable",
+        "deliberative",
+        "ascription",
+        "congeal",
+        "interested",
+        "pitted",
+        "monster",
+        "nickname"
+      ],
+      "kids": {
+        "1-2": [
+          "luxury",
+          "duty",
+          "jump",
+          "beech",
+          "deform",
+          "gazette",
+          "parity",
+          "october",
+          "million",
+          "reddish"
+        ],
+        "3-4": [
+          "weigh",
+          "dismay",
+          "fondly",
+          "manager",
+          "torch",
+          "biochemistry",
+          "asserted",
+          "wickedly",
+          "meaningless",
+          "recruiter"
+        ],
+        "5-6": [
+          "ruby",
+          "season",
+          "fume",
+          "semester",
+          "ease",
+          "brigade",
+          "parakeet",
+          "researcher",
+          "calling",
+          "revoke"
+        ]
+      },
+      "story": "The Quarterly Performance Review"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
