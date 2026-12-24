@@ -60,9 +60,10 @@
     "2026-12-20",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
-  "lastUpdatedKST": "2026-12-23",
+  "lastUpdatedKST": "2026-12-24",
   "history": [
     {
       "date": "2026-10-25",
@@ -3358,6 +3359,61 @@
         ]
       },
       "story": "The Quarterly Performance Review"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "validated",
+      "adult": [
+        "dismiss",
+        "certainty",
+        "warfare",
+        "aging",
+        "inhale",
+        "therefore",
+        "spigot",
+        "flag",
+        "arson",
+        "inveterate"
+      ],
+      "kids": {
+        "1-2": [
+          "walk",
+          "sniff",
+          "doze",
+          "modest",
+          "infield",
+          "convenient",
+          "misfit",
+          "forego",
+          "handclasp",
+          "heartwarming"
+        ],
+        "3-4": [
+          "greed",
+          "tweak",
+          "juicer",
+          "sessions",
+          "similarly",
+          "scapula",
+          "gunnery",
+          "knotted",
+          "funrun",
+          "councilman"
+        ],
+        "5-6": [
+          "frighten",
+          "unwed",
+          "pension",
+          "shocking",
+          "scabbard",
+          "antiquated",
+          "sweetheart",
+          "disrupted",
+          "moderately",
+          "react"
+        ]
+      },
+      "story": "The Final Deadline"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
