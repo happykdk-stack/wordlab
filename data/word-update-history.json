@@ -61,9 +61,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
-  "lastUpdatedKST": "2026-12-24",
+  "lastUpdatedKST": "2026-12-25",
   "history": [
     {
       "date": "2026-10-25",
@@ -3414,6 +3415,61 @@
         ]
       },
       "story": "The Final Deadline"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "validated",
+      "adult": [
+        "interview",
+        "procrastinate",
+        "glean",
+        "reassuring",
+        "curt",
+        "restoration",
+        "synthetic",
+        "fossilize",
+        "deskman",
+        "avocation"
+      ],
+      "kids": {
+        "1-2": [
+          "dowel",
+          "damage",
+          "vigor",
+          "carton",
+          "scant",
+          "propel",
+          "dedicate",
+          "splurge",
+          "lifespan",
+          "burdened"
+        ],
+        "3-4": [
+          "ambush",
+          "ponder",
+          "steamy",
+          "shuck",
+          "polar",
+          "sunbathe",
+          "utter",
+          "workstation",
+          "blenny",
+          "inane"
+        ],
+        "5-6": [
+          "latecomer",
+          "mischief",
+          "case",
+          "walkingstick",
+          "knickknack",
+          "beatable",
+          "meddle",
+          "saying",
+          "mower",
+          "right"
+        ]
+      },
+      "story": "The Morning Assessment"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
