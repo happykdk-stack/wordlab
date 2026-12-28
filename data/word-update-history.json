@@ -64,9 +64,10 @@
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
   ],
-  "lastUpdatedKST": "2026-12-27",
+  "lastUpdatedKST": "2026-12-28",
   "history": [
     {
       "date": "2026-10-25",
@@ -3582,6 +3583,61 @@
         ]
       },
       "story": "The Regional Expansion Strategy"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "validated",
+      "adult": [
+        "shelve",
+        "outperform",
+        "institution",
+        "generousness",
+        "jealous",
+        "prepay",
+        "understated",
+        "consignee",
+        "grantor",
+        "slovenly"
+      ],
+      "kids": {
+        "1-2": [
+          "farther",
+          "priority",
+          "target",
+          "wager",
+          "filler",
+          "marigold",
+          "wellbeing",
+          "cooling",
+          "vandal",
+          "tails"
+        ],
+        "3-4": [
+          "leopard",
+          "cuisine",
+          "monthly",
+          "passage",
+          "loved",
+          "optic",
+          "shrivelled",
+          "consoling",
+          "derision",
+          "slicer"
+        ],
+        "5-6": [
+          "huge",
+          "handwrite",
+          "enamel",
+          "plumage",
+          "west",
+          "power",
+          "niece",
+          "awaken",
+          "astronaut",
+          "escapade"
+        ]
+      },
+      "story": "The Competitive Promotion Cycle"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
