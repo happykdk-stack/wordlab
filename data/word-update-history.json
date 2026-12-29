@@ -65,9 +65,10 @@
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
-  "lastUpdatedKST": "2026-12-28",
+  "lastUpdatedKST": "2026-12-29",
   "history": [
     {
       "date": "2026-10-25",
@@ -3638,6 +3639,61 @@
         ]
       },
       "story": "The Competitive Promotion Cycle"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "validated",
+      "adult": [
+        "cordially",
+        "stuffy",
+        "flange",
+        "floor",
+        "astute",
+        "refutation",
+        "underground",
+        "cohesion",
+        "quantifiable",
+        "befit"
+      ],
+      "kids": {
+        "1-2": [
+          "chart",
+          "zombie",
+          "picket",
+          "abed",
+          "hole",
+          "tracker",
+          "twenties",
+          "reforest",
+          "foxhole",
+          "goodly"
+        ],
+        "3-4": [
+          "therapy",
+          "wake",
+          "paradox",
+          "wages",
+          "welfare",
+          "mitt",
+          "file",
+          "scraper",
+          "steadfast",
+          "singalong"
+        ],
+        "5-6": [
+          "wintry",
+          "analogue",
+          "point",
+          "charter",
+          "undeniable",
+          "swimsuit",
+          "meekly",
+          "temperate",
+          "guard",
+          "abolish"
+        ]
+      },
+      "story": "The Engineering Oversight"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
