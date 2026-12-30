@@ -66,9 +66,10 @@
     "2026-12-26",
     "2026-12-27",
     "2026-12-28",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-30"
   ],
-  "lastUpdatedKST": "2026-12-29",
+  "lastUpdatedKST": "2026-12-30",
   "history": [
     {
       "date": "2026-10-25",
@@ -3694,6 +3695,61 @@
         ]
       },
       "story": "The Engineering Oversight"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "validated",
+      "adult": [
+        "analytic",
+        "consist",
+        "conspiracy",
+        "disappointed",
+        "electrically",
+        "fossilization",
+        "presentable",
+        "reference",
+        "scuttle",
+        "unconventionality"
+      ],
+      "kids": {
+        "1-2": [
+          "announce",
+          "blemish",
+          "cooked",
+          "process",
+          "embarrassed",
+          "factory",
+          "silverware",
+          "face",
+          "bruin",
+          "bluster"
+        ],
+        "3-4": [
+          "tearful",
+          "hate",
+          "rouble",
+          "heiress",
+          "plantain",
+          "howler",
+          "unnoticed",
+          "swear",
+          "perennial",
+          "deficit"
+        ],
+        "5-6": [
+          "funny",
+          "corrupt",
+          "opponent",
+          "alphabetical",
+          "drizzling",
+          "imperative",
+          "cosy",
+          "shear",
+          "fife",
+          "chastise"
+        ]
+      },
+      "story": "The Data Discrepancy"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
