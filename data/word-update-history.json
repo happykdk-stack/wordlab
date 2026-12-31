@@ -67,9 +67,10 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
-  "lastUpdatedKST": "2026-12-30",
+  "lastUpdatedKST": "2026-12-31",
   "history": [
     {
       "date": "2026-10-25",
@@ -3750,6 +3751,61 @@
         ]
       },
       "story": "The Data Discrepancy"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "validated",
+      "adult": [
+        "strategist",
+        "covenant",
+        "inadvertent",
+        "mixer",
+        "waitress",
+        "cuff",
+        "projectile",
+        "pizzaz",
+        "advice",
+        "anywhere"
+      ],
+      "kids": {
+        "1-2": [
+          "pained",
+          "doorpost",
+          "hardness",
+          "airway",
+          "parish",
+          "stoneware",
+          "fouled",
+          "floored",
+          "winesap",
+          "pique"
+        ],
+        "3-4": [
+          "assume",
+          "tenth",
+          "intensive",
+          "baffle",
+          "diligence",
+          "neutralize",
+          "massage",
+          "start",
+          "need",
+          "bluff"
+        ],
+        "5-6": [
+          "golf",
+          "dimmed",
+          "portraitist",
+          "snobbery",
+          "unveiling",
+          "justly",
+          "narrowing",
+          "spender",
+          "hooved",
+          "unrestrained"
+        ]
+      },
+      "story": "The Networking Mixer Dilemma"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
