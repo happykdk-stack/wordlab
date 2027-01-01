@@ -68,9 +68,10 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
-  "lastUpdatedKST": "2026-12-31",
+  "lastUpdatedKST": "2027-01-01",
   "history": [
     {
       "date": "2026-10-25",
@@ -3806,6 +3807,61 @@
         ]
       },
       "story": "The Networking Mixer Dilemma"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "validated",
+      "adult": [
+        "beef",
+        "execute",
+        "vacuum",
+        "earnings",
+        "disintegration",
+        "equipped",
+        "amicable",
+        "composition",
+        "calmness",
+        "expunge"
+      ],
+      "kids": {
+        "1-2": [
+          "southern",
+          "push",
+          "diagram",
+          "busboy",
+          "bauble",
+          "badly",
+          "grouchy",
+          "dextrous",
+          "vortex",
+          "looted"
+        ],
+        "3-4": [
+          "hustle",
+          "acquired",
+          "retread",
+          "peddle",
+          "oddball",
+          "quirky",
+          "modicum",
+          "runoff",
+          "skylark",
+          "wool"
+        ],
+        "5-6": [
+          "purity",
+          "shaft",
+          "ongoing",
+          "chaperone",
+          "outdoorsy",
+          "shareholder",
+          "quarters",
+          "incentive",
+          "mischievous",
+          "human"
+        ]
+      },
+      "story": "The Strategic Lunch Meeting"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
