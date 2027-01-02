@@ -69,9 +69,10 @@
     "2026-12-29",
     "2026-12-30",
     "2026-12-31",
-    "2027-01-01"
+    "2027-01-01",
+    "2027-01-02"
   ],
-  "lastUpdatedKST": "2027-01-01",
+  "lastUpdatedKST": "2027-01-02",
   "history": [
     {
       "date": "2026-10-25",
@@ -3862,6 +3863,61 @@
         ]
       },
       "story": "The Strategic Lunch Meeting"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "validated",
+      "adult": [
+        "provider",
+        "hotspot",
+        "courageous",
+        "relax",
+        "amortisation",
+        "benignity",
+        "ludicrous",
+        "petrify",
+        "maim",
+        "dram"
+      ],
+      "kids": {
+        "1-2": [
+          "fella",
+          "avoidance",
+          "binocular",
+          "sparing",
+          "chuckhole",
+          "spiral",
+          "sitter",
+          "orthodox",
+          "decagon",
+          "forceful"
+        ],
+        "3-4": [
+          "lens",
+          "minimum",
+          "mercury",
+          "vintage",
+          "cellphone",
+          "tern",
+          "meringue",
+          "mouthpart",
+          "turmeric",
+          "girlish"
+        ],
+        "5-6": [
+          "border",
+          "chip",
+          "nurture",
+          "retrace",
+          "walking",
+          "uppercase",
+          "exhaustive",
+          "declaration",
+          "compliments",
+          "dote"
+        ]
+      },
+      "story": "The Network Upgrade Initiative"
     }
   ],
   "notes": "2026-10-26 additions already present in pre-existing main commit; start automatic recovery from 2026-10-25, skip 2026-10-26 to avoid double counting."
